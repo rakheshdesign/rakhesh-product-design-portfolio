@@ -100,6 +100,12 @@ def build(nodes,edges,vb,label,legend=None,legend_y=None):
             o+='<rect x="%s" y="%s" width="26" height="16" rx="5" class="%s"/><text x="%s" y="%s" class="fm-lg2">%s</text>'%(xs,legend_y,cls,xs+36,legend_y+12.5,t); xs+=36+tw(t,'s',12.5)+34
     o+='</svg>'
     return o,list(PROBLEMS),bbox
+def lanes(svg,items):
+    # soft background bands with a small label; inserted right after </defs> so nodes sit on top
+    o=''
+    for x,y,w,h,label in items:
+        o+='<rect x="%s" y="%s" width="%s" height="%s" rx="20" class="fm-lane"/><text x="%s" y="%s" class="fm-ll">%s</text>'%(x,y,w,h,x+22,y+26,esc(label.upper()))
+    return svg.replace('</defs>','</defs>'+o,1)
 FMCSS='''
 .rs-svg .fm-ln{fill:none;stroke:var(--ink3);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .rs-svg .fm-card{fill:var(--card);filter:drop-shadow(0 4px 10px rgba(16,19,24,.13))}
@@ -123,9 +129,12 @@ FMCSS='''
 .rs-svg .fm-warn{fill:color-mix(in srgb,var(--warn) 20%,var(--card));filter:drop-shadow(0 3px 8px rgba(16,19,24,.10))}
 .rs-svg .fm-chip{fill:var(--card);filter:drop-shadow(0 2px 5px rgba(16,19,24,.15))}
 .rs-svg .fm-chipt{font:600 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
+.rs-svg .fm-lane{fill:var(--card2)}
+.rs-svg .fm-ll{font:700 11px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;fill:var(--ink3)}
 .rs-svg .fm-lg{font:700 11px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;fill:var(--ink3)}
 .rs-svg .fm-lg2{font:500 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
 .th[data-theme="dark"] .rs-svg .fm-card.cw{fill:color-mix(in srgb,var(--warn) 16%,var(--elev,var(--card2)))}
 .th[data-theme="dark"] .rs-svg .fm-card,.th[data-theme="dark"] .rs-svg .fm-chip{fill:var(--elev,var(--card2))}
 .th[data-theme="dark"] .rs-svg .fm-th{fill:var(--card)}
+.th[data-theme="dark"] .rs-svg .fm-lane{fill:var(--card)}
 '''
