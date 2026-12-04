@@ -40,6 +40,12 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 - Scan pass on sections 01 and 02 (4 Dec 2026, his note: full of text): shorter bubbles, team cards as compact rows, X-Y-Z shortened; the three Call cards now read tag, title, one how-line and a green outcome chip (the Why rows were dropped, the title carries it).
 - Board height LocalizationAutomation 9400.
 
+## Scan pass on other cases (5 Dec 2026, local and canvas only, NOT pushed)
+Same pass as Localization: short lines, no repeats, merged sections, no empty grid cells. Facts and metrics kept.
+- Onboarding: arc heading and repeated metric replaced by an "In short" line; journey hover texts and Call cards use tag + title + how-line + green outcome chip; duplicate Prototype section merged into the journey grid as a spanning card (fills the empty cells beside tile 7).
+- ShubhViva: Decision chip dropped (same as Call 1); Call cards use the chip pattern; journey output panel fills its height; "Where AI sits" merged into "What I owned" (same points were said three times), with a link to SourcX. Market section left as is: every figure is sourced.
+- Next in order (needs his go-ahead): Digital Charge Verification, Manage Credit Limit, Financial Relief Program.
+
 ## Open items
 - Financial Verification: rebuilt 4 Dec 2026 (user flow whiteboard, three statement scenarios, three simplified web screens; canvas version 219, not pushed live). Open: his Drive photos are camera photos of a monitor with browser tabs, an internal project name and a bank-connect vendor name, so they are NOT used; ask for clean Figma exports if he wants the real screens shown. Which statement set applies to Business vs Customer stays hidden on purpose (he does not want it revealed, 4 Dec 2026); the page says only "depends on segment and review". Do not add the mapping.
 - AI-behaviour case: facts needed from Rakhesh.
