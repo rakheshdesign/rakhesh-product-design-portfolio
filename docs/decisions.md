@@ -18,7 +18,10 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 - Scroll-spy supports several ids per link (`data-sec="work global"`). The older spy ignores links that have `data-sec`; that fixed "Impact stays active after its section".
 
 ## Case-study research rows
-- Pattern: crisp rows of what I did / why / what it gave. Done for Digital Charge Verification. Pending for Canada Experience Gap, Manage Credit Limit, ShubhViva (they have the material).
+- Pattern: crisp rows of what I did / why / what it gave, beside a clean whiteboard (sticky notes, regenerated, Enlarge button, pinch-zoom on phones). Shared CSS block starts at `.rs-r{` in each page; no borders on the figure, dot grid is a data-URI per theme (no gradient).
+- Done: Digital Charge Verification (hypotheses, user flow, journey map, synthesis). Canada Experience Gap (four approaches, two hypotheses). Manage Credit Limit (two readings of the drop-off, then the 50/50 test). ShubhViva (three business hypotheses with tests). Only facts already on each page were used. Live since 4 Dec 2026.
+- Still missing and needs Rakhesh's own material: user flow, journey map and synthesis for Canada, Manage Credit Limit and ShubhViva. Do not invent them.
+- Board heights: Canada 11340, Manage Credit Limit 13800, ShubhViva 14210.
 
 ## Open items
 - Financial Verification: web screens.

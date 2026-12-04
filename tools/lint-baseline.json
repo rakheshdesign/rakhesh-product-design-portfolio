@@ -19,8 +19,8 @@
   "thick_border": 15
  },
  "DigitalChargeVerification": {
-  "border_1px": 171,
-  "gradient_other": 14,
+  "border_1px": 169,
+  "gradient_other": 13,
   "hex_off_token": 270,
   "outline": 3,
   "thick_border": 41

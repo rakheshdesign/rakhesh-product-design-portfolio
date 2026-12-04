@@ -13,7 +13,7 @@
     },
     "CanadaExperienceGap.dc.html": {
       "expand": "fill",
-      "h": 11360,
+      "h": 11340,
       "is_interactive": true,
       "title": "Case \u2014 Canada Experience Gap",
       "w": 1440,
@@ -94,7 +94,7 @@
     },
     "ManageCreditLimit.dc.html": {
       "expand": "fill",
-      "h": 13540,
+      "h": 13800,
       "is_interactive": true,
       "title": "Case \u2014 Manage Credit Limit",
       "w": 1440,
@@ -139,7 +139,7 @@
     },
     "ShubhViva.dc.html": {
       "expand": "fill",
-      "h": 14200,
+      "h": 14210,
       "is_interactive": true,
       "title": "AI \u2014 ShubhViva",
       "w": 1440,
