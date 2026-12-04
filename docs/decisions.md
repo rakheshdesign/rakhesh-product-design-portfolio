@@ -30,12 +30,12 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 - Board heights now: FinancialVerification 11505, DigitalChargeVerification 19798, LocalizationAutomation 9400.
 - Digital Charge Verification flow endings (his words, 4 Dec 2026): Not recognized (last 3 charges) leads to a final screen card "Call us, more verification needed" in the caution (amber) tone, not green; All other (second scenario) joins the existing Social message screen (no second copy). Only the "Then card replacement" arrow under the high-risk box is still an open stub.
 
-## Localization Automation case (improved 4 Dec 2026, on the canvas, not pushed live)
+## Localization Automation case (improved 4 Dec 2026, approved by him, pushed live)
 - Removed repeats: the 80% estimate now shows in the hero tiles and the Outcome block only (hero line and "At a glance" band no longer repeat it); the second "Stop pasting words" headline is gone; the "At a glance" rail keeps four steps with an "In short" box.
 - Merged the Ownership section into the others (its cards repeated Spotted, setup, flow and guidelines). "Made real with" moved into Outcome; Takeaways is now section 05.
 - Outcome now holds: result, where it stands, Hard parts, Made real with. Illustration recoloured from indigo to green.
 - "From wording to design" is now an ecosystem workflow (his words), drawn in flow style B with lanes: Content team (Verbiage, Real-user testing, Approval in Applanga), Design (Figma Variables or Global Strings plugin, then every screen updates), Product and Tech (Guidelines, adopting the process). Wide and tall (phone) versions; builder `tools/flowchart/loc_chart.py`, lane helper `fm.lanes`. The old step-picker is gone.
-- Hard parts are drafted only from what the page already says (two routes and one owner per step, Japanese banner wraps in the illustrative strings, guidelines make it stick). Rakhesh to confirm or correct before push.
+- Hard parts are drafted only from what the page already says (two routes and one owner per step, Japanese banner wraps in the illustrative strings, guidelines make it stick). He approved the copy and pushed live.
 - Hero board "The flow, at a glance" retouched in style B (4 Dec 2026): tops and bottoms aligned across the three columns, flags on the four markets, orthogonal grey connectors with a "feed in" chip, green connectors into Apply market, neutral note pills (the Applanga-or-Variables note now sits under the source column). Animation kept. Builder `tools/flowchart/lw_board.py`. Flag colours are real flag colours (intentional off-token hex, baseline updated for this page).
 - Scan pass on sections 01 and 02 (4 Dec 2026, his note: full of text): shorter bubbles, team cards as compact rows, X-Y-Z shortened; the three Call cards now read tag, title, one how-line and a green outcome chip (the Why rows were dropped, the title carries it).
 - Board height LocalizationAutomation 9400.
