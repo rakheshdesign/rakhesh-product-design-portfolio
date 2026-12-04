@@ -13,7 +13,7 @@ nodes=[
  dict(id='l3',kind='decision',c=(560,640),w=240,h=130,t=['Last 3 approved','charges']),
  dict(id='sc2',kind='decision',c=(910,640),w=170,h=120,t=['Scenario']),
  dict(id='hr',kind='warn',c=(1225,640),w=240,t=['1 Merchant reset guidance','2 Card replacement','3 Social message'],s=[]),
- dict(id='call',kind='warn',c=(560,781),w=240,t=['Call us','More verification needed'],s=[]),
+ dict(id='call',kind='screen',tone='warn',c=(560,817),w=190,t=['Call us'],s=['More verification needed'],thumb=[('bar',.8),('bar',.55),('btn',0)]),
 ]
 edges=[
  E([(170,70),(205,70),(205,220),(240,220)]),
@@ -32,6 +32,6 @@ edges=[
  E([(910,580),(910,500)],label=('All other',910,540)),
 ]
 legend=(10,[('Entry point','fm-start'),('Screen','fm-card'),('Decision','fm-dec'),('Good result','fm-ok'),('Caution','fm-warn')])
-svg,probs,bb=fm.build(nodes,edges,'-5 20 1365 870','User flow whiteboard: four entry points lead to the review screen, which branches into all recognized, not recognized, and high-risk paths',legend,850)
+svg,probs,bb=fm.build(nodes,edges,'-5 20 1365 930','User flow whiteboard: four entry points lead to the review screen, which branches into all recognized, not recognized, and high-risk paths',legend,915)
 if __name__=='__main__':
     print(probs); print({k:tuple(round(x) for x in v) for k,v in bb.items()})

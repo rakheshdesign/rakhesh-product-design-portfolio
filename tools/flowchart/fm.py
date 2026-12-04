@@ -34,9 +34,9 @@ def text(x,y,lines,cls,lh,kind,maxw,anchor='start',name=''):
         o+='<tspan x="%s" dy="%s">%s</tspan>'%(x,0 if i==0 else lh,esc(l))
     return o+'</text>'
 THUMBH=72
-def thumb(x,y,w,kind):
-    h=THUMBH
-    s='<rect x="%s" y="%s" width="%s" height="%s" rx="8" class="fm-th"/>'%(x,y,w,h)
+def thumb(x,y,w,kind,tone=''):
+    h=THUMBH; tc=' w' if tone else ''
+    s='<rect x="%s" y="%s" width="%s" height="%s" rx="8" class="fm-th%s"/>'%(x,y,w,h,tc)
     yy=y+12
     for t,v in kind:
         if t=='bar': s+='<rect x="%s" y="%s" width="%.1f" height="6" rx="3" class="fm-bar"/>'%(x+10,yy,(w-20)*v); yy+=12
@@ -47,7 +47,7 @@ def thumb(x,y,w,kind):
             s+='<circle cx="%s" cy="%s" r="4" class="fm-bar a"/><rect x="%s" y="%s" width="%.1f" height="6" rx="3" class="fm-bar"/>'%(x+16,yy+3,x+26,yy,(w-46)*0.8); yy+=12
         elif t=='drop': s+='<rect x="%s" y="%s" width="%s" height="24" rx="6" class="fm-bar a"/>'%(x+10,yy,w-20); yy+=30
         elif t=='card': s+='<rect x="%s" y="%s" width="%.1f" height="14" rx="4" class="fm-bar a"/>'%(x+10,yy,(w-26)/2); s+='<rect x="%.1f" y="%s" width="%.1f" height="14" rx="4" class="fm-bar"/>'%(x+16+(w-26)/2,yy,(w-26)/2); yy+=20
-        elif t=='btn': s+='<rect x="%s" y="%s" width="36" height="9" rx="4.5" class="fm-btn"/>'%(x+w-46,y+h-15)
+        elif t=='btn': s+='<rect x="%s" y="%s" width="36" height="9" rx="4.5" class="fm-btn%s"/>'%(x+w-46,y+h-15,tc)
     return s
 def card_h(): return 12+THUMBH+22+16+18+14   # two-line titles
 def build(nodes,edges,vb,label,legend=None,legend_y=None):
@@ -69,8 +69,8 @@ def build(nodes,edges,vb,label,legend=None,legend_y=None):
             bbox[name]=(cx-dw/2,cy-dh/2,dw,dh); continue
         if k=='screen':
             h=12+THUMBH+22+16*(len(n['t'])-1)+18+14; x,y=cx-w/2,cy-h/2
-            o+='<g><rect x="%s" y="%s" width="%s" height="%s" rx="16" class="fm-card"/>'%(x,y,w,h)
-            o+=thumb(x+12,y+12,w-24,n['thumb'])
+            o+='<g><rect x="%s" y="%s" width="%s" height="%s" rx="16" class="fm-card%s"/>'%(x,y,w,h,' cw' if n.get('tone') else '')
+            o+=thumb(x+12,y+12,w-24,n['thumb'],n.get('tone',''))
             ty=y+12+THUMBH+22
             o+=text(x+12,ty,n['t'],'fm-ct',16,'t',w-24,'start',name)
             o+=text(x+12,ty+16*(len(n['t'])-1)+18,n['s'],'fm-cs',15,'s',w-24,'start',name)
@@ -104,6 +104,9 @@ FMCSS='''
 .rs-svg .fm-ln{fill:none;stroke:var(--ink3);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .rs-svg .fm-card{fill:var(--card);filter:drop-shadow(0 4px 10px rgba(16,19,24,.13))}
 .rs-svg .fm-th{fill:var(--card2)}
+.rs-svg .fm-th.w{fill:color-mix(in srgb,var(--warn) 14%,var(--card2))}
+.rs-svg .fm-card.cw{fill:color-mix(in srgb,var(--warn) 12%,var(--card))}
+.rs-svg .fm-btn.w{fill:var(--warn)}
 .rs-svg .fm-bar{fill:var(--line)}
 .rs-svg .fm-bar.a{fill:color-mix(in srgb,var(--acc) 30%,var(--card))}
 .rs-svg .fm-btn{fill:var(--fill)}
@@ -122,6 +125,7 @@ FMCSS='''
 .rs-svg .fm-chipt{font:600 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
 .rs-svg .fm-lg{font:700 11px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;fill:var(--ink3)}
 .rs-svg .fm-lg2{font:500 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
+.th[data-theme="dark"] .rs-svg .fm-card.cw{fill:color-mix(in srgb,var(--warn) 16%,var(--elev,var(--card2)))}
 .th[data-theme="dark"] .rs-svg .fm-card,.th[data-theme="dark"] .rs-svg .fm-chip{fill:var(--elev,var(--card2))}
 .th[data-theme="dark"] .rs-svg .fm-th{fill:var(--card)}
 '''
