@@ -54,7 +54,7 @@ def build(nodes,edges,vb,label,legend=None,legend_y=None):
     PROBLEMS.clear()
     o='<svg class="rs-svg" viewBox="%s" role="img" aria-label="%s" xmlns="http://www.w3.org/2000/svg">'%(vb,esc(label))
     mk='fm%d'%(abs(hash(label))%1000)
-    o+='<defs><marker id="%sa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 2 10 6 2 10" fill="none" stroke="var(--acc2)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="%sd" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"><circle cx="5" cy="5" r="4" fill="var(--acc2)"/></marker></defs>'%(mk,mk)
+    o+='<defs><marker id="%sa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 2 10 6 2 10" fill="none" stroke="var(--ink3)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="%sd" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"><circle cx="5" cy="5" r="4" fill="var(--acc)"/></marker></defs>'%(mk,mk)
     for e in edges:
         dash=' stroke-dasharray="5 6"' if e.get('dash') else ''
         o+='<path d="%s" class="fm-ln"%s marker-start="url(#%sd)" marker-end="url(#%sa)"/>'%(rpath(e['pts'],e.get('r',10)),dash,mk,mk)
@@ -101,16 +101,16 @@ def build(nodes,edges,vb,label,legend=None,legend_y=None):
     o+='</svg>'
     return o,list(PROBLEMS),bbox
 FMCSS='''
-.rs-svg .fm-ln{fill:none;stroke:var(--acc2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rs-svg .fm-ln{fill:none;stroke:var(--ink3);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .rs-svg .fm-card{fill:var(--card);filter:drop-shadow(0 4px 10px rgba(16,19,24,.13))}
 .rs-svg .fm-th{fill:var(--card2)}
 .rs-svg .fm-bar{fill:var(--line)}
-.rs-svg .fm-bar.a{fill:color-mix(in srgb,var(--acc2) 30%,var(--card))}
-.rs-svg .fm-btn{fill:var(--acc2)}
+.rs-svg .fm-bar.a{fill:color-mix(in srgb,var(--acc) 30%,var(--card))}
+.rs-svg .fm-btn{fill:var(--fill)}
 .rs-svg .fm-ct{font:600 15px 'Space Grotesk',system-ui,sans-serif;fill:var(--ink)}
 .rs-svg .fm-cs{font:400 12.5px Inter,system-ui,sans-serif;fill:var(--ink3)}
-.rs-svg .fm-start{fill:color-mix(in srgb,var(--acc2) 14%,var(--card));filter:drop-shadow(0 3px 8px rgba(16,19,24,.10))}
-.rs-svg .fm-sd{fill:var(--acc2)}
+.rs-svg .fm-start{fill:color-mix(in srgb,var(--acc) 14%,var(--card));filter:drop-shadow(0 3px 8px rgba(16,19,24,.10))}
+.rs-svg .fm-sd{fill:var(--acc)}
 .rs-svg .fm-pt{font:600 15px 'Space Grotesk',system-ui,sans-serif;fill:var(--ink)}
 .rs-svg .fm-ps{font:400 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
 .rs-svg .fm-dec{fill:color-mix(in srgb,var(--warn) 20%,var(--card));filter:drop-shadow(0 4px 10px rgba(16,19,24,.13))}
@@ -119,7 +119,7 @@ FMCSS='''
 .rs-svg .fm-risk{fill:color-mix(in srgb,var(--bad) 14%,var(--card));filter:drop-shadow(0 3px 8px rgba(16,19,24,.10))}
 .rs-svg .fm-warn{fill:color-mix(in srgb,var(--warn) 20%,var(--card));filter:drop-shadow(0 3px 8px rgba(16,19,24,.10))}
 .rs-svg .fm-chip{fill:var(--card);filter:drop-shadow(0 2px 5px rgba(16,19,24,.15))}
-.rs-svg .fm-chipt{font:600 12.5px Inter,system-ui,sans-serif;fill:var(--acc2)}
+.rs-svg .fm-chipt{font:600 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
 .rs-svg .fm-lg{font:700 11px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;fill:var(--ink3)}
 .rs-svg .fm-lg2{font:500 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
 .th[data-theme="dark"] .rs-svg .fm-card,.th[data-theme="dark"] .rs-svg .fm-chip{fill:var(--elev,var(--card2))}

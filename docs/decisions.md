@@ -25,7 +25,7 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 
 ## Flow chart style (decided 4 Dec 2026)
 - All user flows use the FlowMapp-style look (style B): screen cards with thumbnails, entry and result pills, decision diamonds, thin indigo connectors, label chips, legend. Builder and charts live in `tools/flowchart/`.
-- Applied to Financial Verification (new flow, canvas version 222) and Digital Charge Verification (user flow redrawn, same facts). Also applied (he said yes): Localization Automation process flow (indigo connectors with start dots, indigo number badges, tidy notes in token colours, full-width Apply market button; animations kept) and the Manage Credit Limit option path (soft cards without strokes, indigo root pill, indigo dashed or solid connectors with open arrowheads; connector JS kept). Any new diagram follows style B.
+- Applied to Financial Verification (new flow, canvas version 222) and Digital Charge Verification (user flow redrawn, same facts). Also applied (he said yes): Localization Automation process flow (indigo connectors with start dots, indigo number badges, tidy notes in token colours, full-width Apply market button; animations kept) and the Manage Credit Limit option path (soft cards without strokes, indigo root pill, indigo dashed or solid connectors with open arrowheads; connector JS kept). Any new diagram follows style B. Colours: connectors neutral grey (ink3) with green start dots; chosen or animated paths green (accent); entry pills green tint. No indigo in flow charts (he said it clashed with our tones, 4 Dec 2026).
 - Board heights now: FinancialVerification 11505, DigitalChargeVerification 19680.
 
 ## Open items
