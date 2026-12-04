@@ -1200,7 +1200,7 @@ img.q-fg[src^="data:image/gif"]{display:none}
 .rv-on .q-op li svg path{stroke-dasharray:24;transition:stroke-dashoffset .5s ease calc(var(--d,0s) + .35s + var(--k,0) * .12s)}
 .rv-on .q-op:not([data-in]) li svg path{stroke-dashoffset:24}
 .rv-on .q-op[data-in] li svg path{stroke-dashoffset:0}
-@media (max-width:980px){.q-ops{grid-template-columns:1fr}.q-tree{gap:28px}.q-root{border-radius:22px}}
+@media (max-width:980px){.q-ops{grid-template-columns:1fr;padding-left:40px;box-sizing:border-box}.q-tree{gap:28px}.q-root{border-radius:22px}}
 /* UAT */
 .q-rl{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px 28px;display:flex;flex-direction:column;gap:22px;box-shadow:var(--e2)}
 .q-rlh{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
@@ -1236,7 +1236,7 @@ html.q-measuring .reveal,html.q-measuring [data-rv],html.q-measuring .q-fl,html.
 .rv-on .q-cxo:not([data-in]) .ln:not(.ds){stroke-dashoffset:1}
 .rv-on .q-cxo:not([data-in]) .ah,.rv-on .q-cxo:not([data-in]) .sd,.rv-on .q-cxo:not([data-in]) .q-cxp{opacity:0}
 .q-cxj .q-cx>*,.q-cxj .mc-cx>*{visibility:hidden}
-@media (max-width:980px){.q-cxo.tree{display:none}}
+
 @media (prefers-reduced-motion:reduce){.q-cxo .sr,.q-cxo .fw,.q-wb i{animation:none!important}.q-cxo .ln{transition:none}}
 
 /*v8*/
@@ -1773,7 +1773,7 @@ class Component extends DCLogic {
         var items = [], tree = c.classList.contains('q-tree');
         if (tree) {
           var root = c.querySelector('.q-root'), ops = [].slice.call(c.querySelectorAll('.q-op'));
-          if (root && ops.length) { var rr = R(root); ops.forEach(function (o) { var o2 = R(o); items.push({ kind: 'tree', sx: (rr.l + rr.r) / 2, sy: rr.b, ex: (o2.l + o2.r) / 2, ey: o2.t, dash: !o.classList.contains('ch') }); }); }
+          if (root && ops.length) { var rr = R(root), mob = window.matchMedia('(max-width:980px)').matches; ops.forEach(function (o) { var o2 = R(o); if (mob) { items.push({ kind: 'treem', sx: 26, sy: rr.b, ex: o2.l, ey: o2.t + 46, dash: !o.classList.contains('ch') }); return; } items.push({ kind: 'tree', sx: (rr.l + rr.r) / 2, sy: rr.b, ex: (o2.l + o2.r) / 2, ey: o2.t, dash: !o.classList.contains('ch') }); }); }
         } else {
           var kids = [].slice.call(c.children);
           kids.forEach(function (cx, idx) {
@@ -1809,7 +1809,7 @@ class Component extends DCLogic {
         ov.style.width = j.w + 'px'; ov.style.height = j.h + 'px';
         var out = '', pills = '';
         j.items.forEach(function (it) {
-          if (it.kind !== 'tree' && !it.ok) return;
+          if (it.kind !== 'tree' && it.kind !== 'treem' && !it.ok) return;
           var d, ar, mx, my, ds = it.dash ? ' ds' : '', pl = it.dash ? '' : ' pathLength="1"';
           var P;
           if (it.kind === 'tree') {
@@ -1817,6 +1817,10 @@ class Component extends DCLogic {
             P = Math.abs(it.ex - it.sx) < 3 ? [[it.sx, it.sy], [it.ex, it.ey - 8]] : [[it.sx, it.sy], [it.sx, jy], [it.ex, jy], [it.ex, it.ey - 8]];
             ar = 'translate(' + f(it.ex) + ' ' + f(it.ey) + ') rotate(90)';
             mx = (it.sx + it.ex) / 2; my = jy;
+          } else if (it.kind === 'treem') {
+            P = [[it.sx, it.sy], [it.sx, it.ey], [it.ex - 8, it.ey]];
+            ar = 'translate(' + f(it.ex) + ' ' + f(it.ey) + ')';
+            mx = it.sx; my = it.ey;
           } else if (it.kind === 'v') {
             var rx = Math.min(it.ar + 16, j.w - 8), my2 = (it.ab + it.bt) / 2, ey2 = it.ey - 8;
             if (it.tg) { P = [[it.sx, it.sy], [rx, it.sy], [rx, my2], [it.ex, my2], [it.ex, ey2]]; mx = (rx + it.ex) / 2; }
@@ -1832,7 +1836,7 @@ class Component extends DCLogic {
           d = rp(P, 22);
           out += '<path class="ln' + ds + '"' + pl + ' d="' + d + '"/>';
           out += '<path class="ah' + ds + '" d="M-10 -5.5 L1 0 L-10 5.5 Z" transform="' + ar + '"/>';
-          if (it.kind === 'tree' || it.trig) { out += '<circle class="sr" cx="' + f(it.sx) + '" cy="' + f(it.sy) + '" r="4.5"/><circle class="sd" cx="' + f(it.sx) + '" cy="' + f(it.sy) + '" r="4.5"/>'; }
+          if (it.kind === 'tree' || it.kind === 'treem' || it.trig) { out += '<circle class="sr" cx="' + f(it.sx) + '" cy="' + f(it.sy) + '" r="4.5"/><circle class="sd" cx="' + f(it.sx) + '" cy="' + f(it.sy) + '" r="4.5"/>'; }
           else { out += '<circle class="sd" cx="' + f(it.sx) + '" cy="' + f(it.sy) + '" r="3.5"/>'; }
           if (!it.dash) out += '<circle class="fw" r="2.8" style="offset-path:path(\'' + d + '\')"/>';
           if (it.lab) pills += '<div class="q-cxp" style="left:' + f(mx) + 'px;top:' + f(my) + 'px">' + it.lab + '</div>';

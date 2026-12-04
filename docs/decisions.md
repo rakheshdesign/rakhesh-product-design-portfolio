@@ -24,12 +24,12 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 - Board heights: Canada 11340, Manage Credit Limit 13800, ShubhViva 14210.
 
 ## Open items
-- Financial Verification: web screens.
+- Financial Verification: web screens. Needs Rakhesh's own screens (Figma link or images). Do not mock them up.
 - AI-behaviour case: facts needed from Rakhesh.
-- Bulk Payment: check the Figma embed.
-- Manage Credit Limit: the three-option tree has no connectors on mobile.
+- Canada, Manage Credit Limit, ShubhViva: user flow, journey map and synthesis rows need his own material.
 - Live About/hero still use the older portrait; the new Collaboration portrait is only in the résumé so far.
-- Word version of the résumé still has the old tagline and design.
+- Manage Credit Limit mobile tree connectors: built and on the canvas (version 217), committed, not pushed live yet.
+- Done 4 Dec 2026: Bulk Payment Figma embed checked on the live page (loads after a few seconds, grey while loading, Open in Figma link works). Word résumé rebuilt from `resume/data.py` (new tagline, designation, links) and an editable Claude Doc made; no old copies were found in the account.
 
 ## Canvas facts that bite
 - The canvas editor's autosave can reset a board height to 8000. `tools/lint.py` flags it. Known heights: BulkPayment 9610, CanadaExperienceGap 11360, DesignSystemUsage 6610, DigitalChargeVerification 19600, FinancialReliefProgram 13900, FinancialVerification 10470, GenericMedicine 9140, GravityDeck 8650, LocalizationAutomation 9720, Main 16330, ManageCreditLimit 13540, MechanicalDesign 10930, Onboarding 7650, PaymentsMexico 10100, PlanItPromoPricing 11120, ShubhViva 14200, SourcX 8750, Work 8570.
