@@ -6,7 +6,7 @@
       "expand": "fill",
       "h": 9610,
       "is_interactive": true,
-      "title": "Case \u2014 Bulk Payment Dashboard (Saveo)",
+      "title": "Case — Bulk Payment Dashboard (Saveo)",
       "w": 1440,
       "x": 21280,
       "y": 0
@@ -15,7 +15,7 @@
       "expand": "fill",
       "h": 11340,
       "is_interactive": true,
-      "title": "Case \u2014 Canada Experience Gap",
+      "title": "Case — Canada Experience Gap",
       "w": 1440,
       "x": 7600,
       "y": 0
@@ -24,16 +24,16 @@
       "expand": "fill",
       "h": 6610,
       "is_interactive": true,
-      "title": "Proposals \u2014 Market, type and platform",
+      "title": "Proposals — Market, type and platform",
       "w": 1440,
       "x": 24320,
       "y": 0
     },
     "DigitalChargeVerification.dc.html": {
       "expand": "fill",
-      "h": 19680,
+      "h": 19798,
       "is_interactive": true,
-      "title": "Case \u2014 Digital Charge Verification",
+      "title": "Case — Digital Charge Verification",
       "w": 1440,
       "x": 4560,
       "y": 0
@@ -42,7 +42,7 @@
       "expand": "fill",
       "h": 13900,
       "is_interactive": true,
-      "title": "Case \u2014 Financial Relief Program",
+      "title": "Case — Financial Relief Program",
       "w": 1440,
       "x": 6080,
       "y": 0
@@ -51,7 +51,7 @@
       "expand": "fill",
       "h": 11505,
       "is_interactive": true,
-      "title": "Case \u2014 Financial Verification",
+      "title": "Case — Financial Verification",
       "w": 1440,
       "x": 9120,
       "y": 0
@@ -60,7 +60,7 @@
       "expand": "fill",
       "h": 9140,
       "is_interactive": true,
-      "title": "Case \u2014 Generic Medicine (Saveo)",
+      "title": "Case — Generic Medicine (Saveo)",
       "w": 1440,
       "x": 25840,
       "y": 0
@@ -69,7 +69,7 @@
       "expand": "fill",
       "h": 8650,
       "is_interactive": true,
-      "title": "AI \u2014 Gravity",
+      "title": "AI — Gravity",
       "w": 1440,
       "x": 18240,
       "y": 0
@@ -78,7 +78,7 @@
       "expand": "fill",
       "h": 9720,
       "is_interactive": true,
-      "title": "Proposal \u2014 Localization Automation",
+      "title": "Proposal — Localization Automation",
       "w": 1440,
       "x": 13680,
       "y": 0
@@ -96,7 +96,7 @@
       "expand": "fill",
       "h": 13800,
       "is_interactive": true,
-      "title": "Case \u2014 Manage Credit Limit",
+      "title": "Case — Manage Credit Limit",
       "w": 1440,
       "x": 3040,
       "y": 0
@@ -114,7 +114,7 @@
       "expand": "fill",
       "h": 7650,
       "is_interactive": true,
-      "title": "Case \u2014 Onboarding (Saveo)",
+      "title": "Case — Onboarding (Saveo)",
       "w": 1440,
       "x": 22800,
       "y": 0
@@ -123,7 +123,7 @@
       "expand": "fill",
       "h": 10100,
       "is_interactive": true,
-      "title": "Case \u2014 Payments, Mexico",
+      "title": "Case — Payments, Mexico",
       "w": 1440,
       "x": 12160,
       "y": 0
@@ -132,7 +132,7 @@
       "expand": "fill",
       "h": 11120,
       "is_interactive": true,
-      "title": "Case \u2014 Plan It Promo Pricing",
+      "title": "Case — Plan It Promo Pricing",
       "w": 1440,
       "x": 10640,
       "y": 0
@@ -141,7 +141,7 @@
       "expand": "fill",
       "h": 14210,
       "is_interactive": true,
-      "title": "AI \u2014 ShubhViva",
+      "title": "AI — ShubhViva",
       "w": 1440,
       "x": 16720,
       "y": 0
@@ -150,7 +150,7 @@
       "expand": "fill",
       "h": 8750,
       "is_interactive": true,
-      "title": "AI \u2014 SourcX",
+      "title": "AI — SourcX",
       "w": 1440,
       "x": 15200,
       "y": 0
