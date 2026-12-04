@@ -23,6 +23,11 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 - Still missing and needs Rakhesh's own material: user flow, journey map and synthesis for Canada, Manage Credit Limit and ShubhViva. Do not invent them.
 - Board heights: Canada 11340, Manage Credit Limit 13800, ShubhViva 14210.
 
+## Flow chart style (decided 4 Dec 2026)
+- All user flows use the FlowMapp-style look (style B): screen cards with thumbnails, entry and result pills, decision diamonds, thin indigo connectors, label chips, legend. Builder and charts live in `tools/flowchart/`.
+- Applied to Financial Verification (new flow, canvas version 222) and Digital Charge Verification (user flow redrawn, same facts). Not yet applied: Localization Automation process flow, Manage Credit Limit option path (asked Rakhesh whether they count).
+- Board heights now: FinancialVerification 11505, DigitalChargeVerification 19680.
+
 ## Open items
 - Financial Verification: rebuilt 4 Dec 2026 (user flow whiteboard, three statement scenarios, three simplified web screens; canvas version 219, not pushed live). Open: his Drive photos are camera photos of a monitor with browser tabs, an internal project name and a bank-connect vendor name, so they are NOT used; ask for clean Figma exports if he wants the real screens shown. Which statement set applies to Business vs Customer was not given, so the page says only "depends on segment and review". Do not invent the mapping.
 - AI-behaviour case: facts needed from Rakhesh.
@@ -32,5 +37,5 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 - Done 4 Dec 2026: Bulk Payment Figma embed checked on the live page (loads after a few seconds, grey while loading, Open in Figma link works). Word résumé rebuilt from `resume/data.py` (new tagline, designation, links) and an editable Claude Doc made; no old copies were found in the account.
 
 ## Canvas facts that bite
-- The canvas editor's autosave can reset a board height to 8000. `tools/lint.py` flags it. Known heights: BulkPayment 9610, CanadaExperienceGap 11360, DesignSystemUsage 6610, DigitalChargeVerification 19600, FinancialReliefProgram 13900, FinancialVerification 11590, GenericMedicine 9140, GravityDeck 8650, LocalizationAutomation 9720, Main 16330, ManageCreditLimit 13540, MechanicalDesign 10930, Onboarding 7650, PaymentsMexico 10100, PlanItPromoPricing 11120, ShubhViva 14200, SourcX 8750, Work 8570.
+- The canvas editor's autosave can reset a board height to 8000. `tools/lint.py` flags it. Known heights: BulkPayment 9610, CanadaExperienceGap 11360, DesignSystemUsage 6610, DigitalChargeVerification 19680, FinancialReliefProgram 13900, FinancialVerification 11505, GenericMedicine 9140, GravityDeck 8650, LocalizationAutomation 9720, Main 16330, ManageCreditLimit 13540, MechanicalDesign 10930, Onboarding 7650, PaymentsMexico 10100, PlanItPromoPricing 11120, ShubhViva 14200, SourcX 8750, Work 8570.
 - A canvas publish over a hand edit is refused and names the file to re-read; always read the latest first.

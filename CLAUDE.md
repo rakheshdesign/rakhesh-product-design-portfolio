@@ -38,7 +38,7 @@ Header on every page: Impact, Work, Proposals, AI builds, About, plus a 3 px rea
 Removed on purpose, do not bring back: "How I design AI behaviour" block, Financial Verification outcome card, hero cursor hint, hero "More about me" button, project list in the mobile menu, CAD or mechanical chips in About.
 
 ## Status and open items
-See `docs/decisions.md` ("Open items"). Last updated: 4 Dec 2026 (research rows live on Canada, Manage Credit Limit, ShubhViva; Financial Verification rebuilt on the canvas, not pushed). Live commit before this pack was added: e7dabfd (résumé tagline). Check `git log` for newer.
+See `docs/decisions.md` ("Open items"). Last updated: 4 Dec 2026 (research rows live on Canada, Manage Credit Limit, ShubhViva; Financial Verification rebuilt and Digital Charge Verification flow restyled in the FlowMapp-style chart, both on the canvas, not pushed). Flow-chart builder: `tools/flowchart/`. Live commit before this pack was added: e7dabfd (résumé tagline). Check `git log` for newer.
 
 ## What is NOT in this public repo
 Private source notes (career facts, project inventory, metrics, facts-and-gaps with confidentiality rules) are kept by Rakhesh in a private handover zip, not here, because the repo is public. If a new Claude needs them, ask him to attach the zip. Until then, use only what is on the live site and in `docs/`, and ask before stating any new claim. Never put internal American Express project names, code names or unreleased details in this repo or the portfolio.

@@ -31,7 +31,7 @@
     },
     "DigitalChargeVerification.dc.html": {
       "expand": "fill",
-      "h": 19600,
+      "h": 19680,
       "is_interactive": true,
       "title": "Case \u2014 Digital Charge Verification",
       "w": 1440,
@@ -49,7 +49,7 @@
     },
     "FinancialVerification.dc.html": {
       "expand": "fill",
-      "h": 11590,
+      "h": 11505,
       "is_interactive": true,
       "title": "Case \u2014 Financial Verification",
       "w": 1440,
