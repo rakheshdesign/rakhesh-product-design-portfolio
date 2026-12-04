@@ -36,6 +36,7 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 - Outcome now holds: result, where it stands, Hard parts, Made real with. Illustration recoloured from indigo to green.
 - "From wording to design" is now an ecosystem workflow (his words), drawn in flow style B with lanes: Content team (Verbiage, Real-user testing, Approval in Applanga), Design (Figma Variables or Global Strings plugin, then every screen updates), Product and Tech (Guidelines, adopting the process). Wide and tall (phone) versions; builder `tools/flowchart/loc_chart.py`, lane helper `fm.lanes`. The old step-picker is gone.
 - Hard parts are drafted only from what the page already says (two routes and one owner per step, Japanese banner wraps in the illustrative strings, guidelines make it stick). Rakhesh to confirm or correct before push.
+- Hero board "The flow, at a glance" retouched in style B (4 Dec 2026): tops and bottoms aligned across the three columns, flags on the four markets, orthogonal grey connectors with a "feed in" chip, green connectors into Apply market, neutral note pills (the Applanga-or-Variables note now sits under the source column). Animation kept. Builder `tools/flowchart/lw_board.py`. Flag colours are real flag colours (intentional off-token hex, baseline updated for this page).
 - Board height LocalizationAutomation 9620.
 
 ## Open items
