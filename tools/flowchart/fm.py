@@ -12,10 +12,11 @@ def _sg():
     except Exception:
         return ImageFont.truetype(_INTER+'Inter-SemiBold.otf',100)
 F={'t':_sg(),'s':ImageFont.truetype(_INTER+'Inter-Regular.otf',100),'c':ImageFont.truetype(_INTER+'Inter-SemiBold.otf',100)}
+F['k']=F['c']
 def tw(txt,kind,size): return F[kind].getlength(txt)*size/100
 def esc(t): return html.escape(t,quote=False)
 PROBLEMS=[]
-SIZES={'t':15,'s':12.5,'c':12.5}
+SIZES={'t':15,'s':12.5,'c':12.5,'k':11.2}
 def rpath(pts,r=12):
     d='M%s %s'%pts[0]
     for i in range(1,len(pts)-1):
@@ -76,14 +77,16 @@ def build(nodes,edges,vb,label,legend=None,legend_y=None):
             o+=text(x+12,ty+16*(len(n['t'])-1)+18,n['s'],'fm-cs',15,'s',w-24,'start',name)
             o+='</g>'; bbox[name]=(x,y,w,h); continue
         # pills: start / ok / risk
-        cls={'start':'fm-start','ok':'fm-ok','risk':'fm-risk','warn':'fm-warn'}[k]
+        cls={'start':'fm-start','ok':'fm-ok','risk':'fm-risk','warn':'fm-warn','plain':'fm-plain'}[k]
         nt,ns=len(n['t']),len(n['s'])
+        kk=n.get('k'); ex=18 if kk else 0   # optional small kicker line above the title
         block=17*(nt-1)+(6+15*ns if ns else 0)
-        h=max(n.get('minh',64),block+14+34)
+        h=max(n.get('minh',64),block+ex+14+34)
         x,y=cx-w/2,cy-h/2
-        o+='<rect x="%s" y="%s" width="%s" height="%s" rx="%s" class="%s"/>'%(x,y,w,h,min(26,h/2),cls)
+        o+='<rect x="%s" y="%s" width="%s" height="%s" rx="%s" class="%s"/>'%(x,y,w,h,min(n.get('rx',26),h/2),cls)
         padl=34 if k=='start' else 20
-        b1=cy-(block+9)/2+12   # cap-height approx 11
+        b1=cy-(block+ex+9)/2+12+ex   # cap-height approx 11
+        if kk: o+=text(x+padl,b1-17,[kk.upper()],'fm-kk',0,'k',w-padl-14,'start',name)
         if k=='start': o+='<circle cx="%s" cy="%s" r="4.5" class="fm-sd"/>'%(x+19,b1-5)
         o+=text(x+padl,b1,n['t'],'fm-pt',17,'t',w-padl-14,'start',name)
         if ns: o+=text(x+padl,b1+17*(nt-1)+20,n['s'],'fm-ps',15,'s',w-padl-14,'start',name)
@@ -127,6 +130,8 @@ FMCSS='''
 .rs-svg .fm-ok{fill:color-mix(in srgb,var(--acc) 18%,var(--card));filter:drop-shadow(0 3px 8px rgba(16,19,24,.10))}
 .rs-svg .fm-risk{fill:color-mix(in srgb,var(--bad) 14%,var(--card));filter:drop-shadow(0 3px 8px rgba(16,19,24,.10))}
 .rs-svg .fm-warn{fill:color-mix(in srgb,var(--warn) 20%,var(--card));filter:drop-shadow(0 3px 8px rgba(16,19,24,.10))}
+.rs-svg .fm-plain{fill:var(--card);filter:drop-shadow(0 3px 8px rgba(16,19,24,.12))}
+.rs-svg .fm-kk{font:700 10.5px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.07em;fill:var(--ink3)}
 .rs-svg .fm-chip{fill:var(--card);filter:drop-shadow(0 2px 5px rgba(16,19,24,.15))}
 .rs-svg .fm-chipt{font:600 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
 .rs-svg .fm-lane{fill:var(--card2)}
@@ -134,6 +139,7 @@ FMCSS='''
 .rs-svg .fm-lg{font:700 11px 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;fill:var(--ink3)}
 .rs-svg .fm-lg2{font:500 12.5px Inter,system-ui,sans-serif;fill:var(--ink2)}
 .th[data-theme="dark"] .rs-svg .fm-card.cw{fill:color-mix(in srgb,var(--warn) 16%,var(--elev,var(--card2)))}
+.th[data-theme="dark"] .rs-svg .fm-plain{fill:var(--elev,var(--card2))}
 .th[data-theme="dark"] .rs-svg .fm-card,.th[data-theme="dark"] .rs-svg .fm-chip{fill:var(--elev,var(--card2))}
 .th[data-theme="dark"] .rs-svg .fm-th{fill:var(--card)}
 .th[data-theme="dark"] .rs-svg .fm-lane{fill:var(--card)}

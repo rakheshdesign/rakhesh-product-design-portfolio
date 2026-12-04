@@ -45,7 +45,7 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Onboarding: arc heading and repeated metric replaced by an "In short" line; journey hover texts and Call cards use tag + title + how-line + green outcome chip; duplicate Prototype section merged into the journey grid as a spanning card (fills the empty cells beside tile 7).
 - ShubhViva: Decision chip dropped (same as Call 1); Call cards use the chip pattern; journey output panel fills its height; "Where AI sits" merged into "What I owned" (same points were said three times), with a link to SourcX. Market section left as is: every figure is sourced.
 - Digital Charge Verification (canvas and local, not pushed): the "What we will watch after launch" targets were dropped from UAT "What comes next" because they repeat the ask's "What success looks like" (same three targets); roadmap kept. Research bubble line "So: hypotheses, flow, journey, insights" dropped (the rail below says it). Crit headings de-duplicated ("What the crits changed", "The loop"). Strategy card centred beside the scene; recommendation 7 spans the row.
-- Open: the design-section IA flow (`.dv-wsc`) still scrolls sideways on desktop; his rule is diagrams fill the width and pinch-zoom. Needs a rebuild in the flow-chart builder.
+- DCV design-section IA flow rebuilt in style B (`tools/flowchart/dcv_ia.py`): two soft lanes (happy path, not-mine path), screen pills with a small kicker, dashed optional/side screens, legend; fills the width, Enlarge toggle, no sideways scroll. `fm.py` gained optional `k` (kicker) and a `plain` kind; the page carries the extra `.fm-plain`, `.fm-kk`, `.fm-lane` CSS.
 - Next in order (needs his go-ahead): Manage Credit Limit, Financial Relief Program.
 
 ## Open items
