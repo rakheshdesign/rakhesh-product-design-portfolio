@@ -1076,6 +1076,21 @@ img.q-fg[src^="data:image/gif"]{display:none}
 /* whiteboard connectors (JS drawn) */
 html.q-measuring .reveal,html.q-measuring [data-rv],html.q-measuring .q-fl,html.q-measuring .mc-st{transform:none!important;translate:none!important;scale:none!important;rotate:none!important;transition:none!important;animation:none!important}
 .q-uf,.q-ca,.q-flow5,.mc-sb,.q-tree{position:relative}
+/* Option path in flow-chart style B: soft cards, indigo connectors, open arrowheads */
+.q-root{border:0;background:color-mix(in srgb,var(--acc2) 14%,var(--card));box-shadow:0 3px 8px rgba(16,19,24,.10),0 14px 28px -14px rgba(16,19,24,.18)}
+.q-rt{color:var(--acc2)}
+.q-op{border:0;border-radius:20px;box-shadow:0 4px 10px rgba(16,19,24,.10),0 16px 32px -16px rgba(16,19,24,.16);padding:22px}
+.q-op:hover{border:0;box-shadow:var(--e3)}
+.q-op.ch{border:0;box-shadow:0 4px 10px rgba(16,19,24,.10),0 24px 52px -24px var(--glow)}
+.q-oph .tg{box-shadow:none;background:var(--card2)}
+.q-cxo.tree .ln{stroke:var(--acc2);stroke-width:1.6}
+.q-cxo.tree .ln.ds{stroke:var(--acc2);stroke-dasharray:4 6;opacity:.7}
+.q-cxo.tree .ah{fill:none;stroke:var(--acc2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.q-cxo.tree .ah.ds{fill:none;stroke:var(--acc2);opacity:.7}
+.q-cxo.tree .sd,.q-cxo.tree .fw{fill:var(--acc2)}
+.q-cxo.tree .sr{stroke:var(--acc2)}
+.th[data-theme="dark"] .q-op,.th[data-theme="dark"] .q-root{background:var(--elev,var(--card2))}
+
 .q-cxo{position:absolute;left:0;top:0;pointer-events:none;z-index:6;translate:none!important;scale:1!important}
 .q-cxo svg{position:absolute;left:0;top:0;overflow:visible}
 .q-cxo .ln{fill:none;stroke:var(--ink2);stroke-width:1.9;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset 1s cubic-bezier(.4,0,.2,1) .2s}
@@ -1691,7 +1706,7 @@ class Component extends DCLogic {
           }
           d = rp(P, 22);
           out += '<path class="ln' + ds + '"' + pl + ' d="' + d + '"/>';
-          out += '<path class="ah' + ds + '" d="M-10 -5.5 L1 0 L-10 5.5 Z" transform="' + ar + '"/>';
+          out += '<path class="ah' + ds + '" d="' + ((it.kind === 'tree' || it.kind === 'treem') ? 'M-8 -5 L0 0 L-8 5' : 'M-10 -5.5 L1 0 L-10 5.5 Z') + '" transform="' + ar + '"/>';
           if (it.kind === 'tree' || it.kind === 'treem' || it.trig) { out += '<circle class="sr" cx="' + f(it.sx) + '" cy="' + f(it.sy) + '" r="4.5"/><circle class="sd" cx="' + f(it.sx) + '" cy="' + f(it.sy) + '" r="4.5"/>'; }
           else { out += '<circle class="sd" cx="' + f(it.sx) + '" cy="' + f(it.sy) + '" r="3.5"/>'; }
           if (!it.dash) out += '<circle class="fw" r="2.8" style="offset-path:path(\'' + d + '\')"/>';
