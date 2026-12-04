@@ -69,8 +69,8 @@
  "ManageCreditLimit": {
   "border_1px": 94,
   "gradient_other": 10,
-  "hex_off_token": 372,
-  "thick_border": 24
+  "hex_off_token": 369,
+  "thick_border": 23
  },
  "MechanicalDesign": {
   "border_1px": 134,
