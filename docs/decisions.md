@@ -10,6 +10,7 @@ Newest first. Add an entry whenever a decision changes how the site or résumé 
 - All contact items are clickable links (phone, email, portfolio, LinkedIn), on icons and on text.
 - Page boxes are cropped to 595.5 x 842.25 pt so no white edge shows (Chromium otherwise adds ~0.6 pt of white).
 - Rebuild: see `resume/README.md`.
+- 5 Dec 2026: two-page layout fix only (no content change). Experience and Core Skills cards have the same fixed height (561 px) so their bottoms align; the five metrics use space-between with no-wrap labels so the gaps are equal.
 
 ## Navigation (Nov 2026)
 - Same header on every page: Impact, Work, Proposals, AI builds, About. No per-case section links in the header.

@@ -50,7 +50,9 @@ def contact_dark(sz=30):
     return f"""<div style="display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:{INK2}">
   <div style="line-height:1.9"><div style="display:flex;gap:9px;align-items:center">{circ('phone','tel:+917036534813',20)}<a href="tel:+917036534813">{PHONE}</a></div><div style="display:flex;gap:9px;align-items:center">{circ('mail','mailto:'+EMAIL,20)}<a href="mailto:{EMAIL}">{EMAIL}</a></div></div>
   <div style="display:flex;gap:10px">{circ('globe',PORT,sz)}{circ('in',LI,sz)}</div></div>"""
-def stats(n,l,pad,gap=1):
+def stats(n,l,pad,gap=1,even=False):
+    if even:
+        return '<div style="display:flex;justify-content:space-between">'+''.join(f'<div style="flex:none"><div class="sg" style="font-size:{n}px;font-weight:700;color:{ACC};line-height:1.1">{a}</div><div style="font-size:{l}px;color:{INK3};margin-top:{gap}px;line-height:1.3;white-space:nowrap">{b}</div></div>' for a,b in STATS)+'</div>'
     return '<div style="display:flex">'+''.join(f'<div style="flex:1;padding-right:{pad}px"><div class="sg" style="font-size:{n}px;font-weight:700;color:{ACC};line-height:1.1">{a}</div><div style="font-size:{l}px;color:{INK3};margin-top:{gap}px;line-height:1.3">{b}</div></div>' for a,b in STATS)+'</div>'
 SK=[("AI",["AI-assisted design and building","Claude Design","Claude Code","Replit","Figma Make","Copilot","Human-AI interaction design"]),
 ("Research &amp; Optimization",["Usability and UAT testing","Journey mapping","A/B experiments","Hypotheses and synthesis"]),
@@ -91,9 +93,9 @@ def two():
   <div style="margin-top:16px;font-size:11.3px;line-height:1.5;color:{INK2}">{SUMMARY}</div>
   <div style="margin-top:7px;font-size:11.3px;line-height:1.5;color:{INK2}">{SUMMARY2}</div>
  </div>
- <div style="position:absolute;left:40px;right:40px;top:396px;border-radius:22px;background:{CARD};padding:12px 22px">{stats(26,9.8,8,2)}</div>
- <div style="position:absolute;left:40px;right:40px;top:486px;bottom:76px;display:flex;gap:14px">
-  <div style="width:47%;border-radius:22px;background:{CARD};padding:18px 18px">
+ <div style="position:absolute;left:40px;right:40px;top:396px;border-radius:22px;background:{CARD};padding:12px 22px">{stats(26,9.8,8,2,True)}</div>
+ <div style="position:absolute;left:40px;right:40px;top:486px;height:561px;display:flex;gap:14px;align-items:stretch">
+  <div style="width:47%;height:561px;box-sizing:border-box;overflow:hidden;border-radius:22px;background:{CARD};padding:18px 18px">
    <div class="sg" style="font-size:19px;font-weight:700;margin-bottom:12px">Experience</div>
    {exp}
    <div class="sg" style="font-size:17px;font-weight:700;margin:20px 0 8px">Education</div>
@@ -101,7 +103,7 @@ def two():
    <div class="sg" style="font-size:17px;font-weight:700;margin:20px 0 8px">Certifications</div>
    <div style="font-size:11px;line-height:1.55"><b>Digital Skills:</b> <span style="color:{INK2}">User Experience</span><br><b>Enterprise Design Thinking</b> <span style="color:{INK2}">Practitioner</span></div>
   </div>
-  <div style="flex:1;border-radius:22px;background:{CARD};padding:18px 18px">
+  <div style="flex:1;height:561px;box-sizing:border-box;overflow:hidden;border-radius:22px;background:{CARD};padding:18px 18px">
    <div class="sg" style="font-size:19px;font-weight:700;margin-bottom:12px">Core Skills</div>
    {skills}
   </div>
