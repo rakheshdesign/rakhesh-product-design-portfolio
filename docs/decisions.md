@@ -88,3 +88,10 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 
 ## 5 Dec 2026: SourcX client journey (canvas v261, local commit, not pushed)
 - "The client journey" was an interactive picker that read as a UI demo with an empty panel. Rebuilt as "A client's journey on SourcX": five numbered steps (Search, List, Compare, Decide, Commit), each with the client's action and a "SourcX gives" line, same facts as before. CSS `/* journey lane */`, classes `jl-*`; vertical on phones.
+
+## 5 Dec 2026: ShubhViva story rebuild (canvas v262, local commit, not pushed)
+- Problem: the page led with a 6,800 px market section, so the reader met data before knowing what is being solved. New order: arc, 01 The story, 02 The bet (calls and journey), 03 The product, 04 The evidence, 05 My part, 06 Takeaways (backgrounds alternate).
+- 01 The story: three beats (what it solves, why it matters, the direction) plus a stage table "Where it hurts, and what I designed" (Find, Book, Invite, Coordinate, Pay) with the stat, the feature and its status (On the site, Idea, On the site, Building, Principle). Every number and feature line was already on the page (market planning stages and the studio texts). CSS `/* story */`, classes `sv-*`.
+- 04 The evidence: the six market beats are now CSS radio tabs (Scale, Planning, Parents, Money, The invitation, Ecosystem), same content, sources card always visible. Page 13,682 to 10,217 px. Tabs use `ev-*` and `mkev0..5`.
+- The journey: a five-stage path with a segmented progress bar, the live studio as a filled card and four "Building" cards (`sj-*`). My part: "What I owned" list plus a "Built with AI" panel (`ow2-*`). Same facts.
+- Arc rail now has five items (5 columns above 900 px).
