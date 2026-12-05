@@ -1737,6 +1737,33 @@ class Component extends DCLogic {
         var tk = 0; window.addEventListener('scroll', function () { if (!tk) { tk = 1; requestAnimationFrame(function () { tk = 0; par(); }); } }, { passive: true }); par();
 
         // ---- Moments: a quiet drive down a grey winding road, photos stand at the roadside
+        // photos come from the /moments folder (manifest.json); the five figures in the markup are the fallback
+        function fetchMoments(cb) {
+          var done = false; function fin() { if (!done) { done = true; cb(); } }
+          try {
+            if (!window.fetch) { fin(); return; }
+            var tm = setTimeout(fin, 2500);
+            fetch('/moments/manifest.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+              clearTimeout(tm); if (done) return;
+              if (j && j.length) {
+                var stg = mo.querySelector('.mo2-stage'), vwr = stg && stg.querySelector('.dr-view');
+                if (stg && vwr) {
+                  [].slice.call(stg.querySelectorAll('.mo2-f')).forEach(function (f) { f.parentNode.removeChild(f); });
+                  j.slice(0, 14).forEach(function (m, k) {
+                    var f = document.createElement('figure'), c = document.createElement('div'), i = document.createElement('div'), im = document.createElement('img'), fc = document.createElement('figcaption'), t = document.createElement('span'), sm = document.createElement('small');
+                    f.className = 'mo2-f' + (m.h > m.w ? ' mo2-p' : ''); f.style.setProperty('--k', k); f.setAttribute('data-k', k); f.setAttribute('data-d', m.sub || '');
+                    c.className = 'mo2-c'; i.className = 'mo2-i';
+                    im.src = m.src; im.alt = m.title || ''; im.width = m.w; im.height = m.h; im.decoding = 'async';
+                    t.textContent = m.title || ''; sm.textContent = m.sub || '';
+                    i.appendChild(im); fc.appendChild(t); fc.appendChild(sm); c.appendChild(i); c.appendChild(fc); f.appendChild(c); stg.insertBefore(f, vwr);
+                  });
+                }
+              }
+              fin();
+            }).catch(fin);
+          } catch (x) { fin(); }
+        }
+        fetchMoments(function () {
         var st = mo.querySelector('.mo2-stage'), fs = [].slice.call(mo.querySelectorAll('.mo2-f')), pp = mo.querySelector('.mo2-pp');
         var vw = mo.querySelector('.dr-view'), wd = mo.querySelector('.dr-world'), cap = mo.querySelector('.dr-cap');
         if (reduce || !fs.length || !vw || !wd || !cap) { mo.classList.add('mo2-still'); return; }
@@ -1807,6 +1834,7 @@ class Component extends DCLogic {
         pp.addEventListener('click', function () { var p = mo.classList.toggle('is-paused'); tgt = p ? 0 : 1; pp.setAttribute('aria-pressed', p ? 'true' : 'false'); pp.setAttribute('aria-label', p ? 'Resume' : 'Pause'); kick(); });
         if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { on = es[0].isIntersecting; if (on) kick(); }, { threshold: .15 }).observe(mo); else { on = true; kick(); }
         render();
+        });
       }
       init(0);
     })(); } catch (x) {}

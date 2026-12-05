@@ -1,0 +1,34 @@
+name: Process moments
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'moments/inbox/**'
+      - 'moments/photos/**'
+permissions:
+  contents: write
+concurrency:
+  group: moments
+  cancel-in-progress: false
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow pillow-heif
+      - run: python3 tools/moments.py
+      - name: Commit processed photos and manifest
+        run: |
+          git config user.name "rakheshdesign"
+          git config user.email "rakheshdesign@users.noreply.github.com"
+          git add -A moments
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Moments: process new photos and update manifest"
+            git pull --rebase origin main
+            git push origin main
+          fi
