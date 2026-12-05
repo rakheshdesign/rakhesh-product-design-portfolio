@@ -127,3 +127,10 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Home: globe pins show a tooltip with the full country name on hover, focus and select (`data-name` + `.gpin::before`). "Impactful" filter chip removed from Home and Work (no `data-im` filtering left in CSS).
 - Onboarding: hero phone is an auto-played, looping demo (inert phone, Pause and Replay, starts in view, paused under reduced motion); the seven screens are two lanes (before the form, the three-step form) with grey connectors and smaller phones; Prototype card is full width below.
 - Bulk Payment: five call cards cut to one short line each; takeaways are four icon rows (learned / showed up here).
+
+## 5 Dec 2026: Home review apply, part 5 (canvas v271, local, not pushed)
+- Mobile menu: page blur 5px with lighter dim, panel blur 12px, eased panel and row entrance.
+- Footer rebuilt (`.ft2`): "Jump to" chips (Impact, Work, Proposals, AI builds, About), "Elsewhere" chips (LinkedIn, Behance, Email, Résumé), one status row (availability, clock, engineering side, back to top). Global and Leadership links removed.
+- AI section: orbit replaced by a still isometric three-layer illustration (Process, Evaluate, Product) with labels, no click-to-reveal. Old orbit JS block is dead code, safe to remove later.
+- "Two different skills": rows with name, tag and one line (`.ai2-l`), no paragraph bullets.
+- Moments: "now showing" card (tag, title, date), progress dots, front photo scale 1.22, others dimmed less (`.mo2-now`, `.mo2-dots`).
