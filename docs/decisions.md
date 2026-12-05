@@ -134,3 +134,4 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - AI section: orbit replaced by a still isometric three-layer illustration (Process, Evaluate, Product) with labels, no click-to-reveal. Old orbit JS block is dead code, safe to remove later.
 - "Two different skills": rows with name, tag and one line (`.ai2-l`), no paragraph bullets.
 - Moments (revised, canvas v272): the first "now showing" card with tags was rejected (he did not want tags). Now a stack of prints: top print shows caption and date, flips off to the back every 3.6 s, tap flips or brings a print up, counter and pause only. No tags anywhere in Moments.
+- Filter chips (Home, Work): hidden radios were `position:absolute`, so clicking a chip scrolled the page back to the radio (jump). Now `position:fixed;top:0;left:0`, plus a `change` listener that scrolls the list top under the chip bar when it is above it (canvas v273).

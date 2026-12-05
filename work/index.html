@@ -539,7 +539,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 .tipw:hover .tipc,.tipw:focus-within .tipc{opacity:1;visibility:visible;transform:none}
 /*pf*/
 .pf-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.pf-in{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.pf-in{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
 .pf-chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink2);font:600 15px 'Space Grotesk',system-ui,sans-serif;cursor:pointer;white-space:nowrap;transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .25s,background .25s,color .25s}
 .pf-chip:hover{transform:translateY(-2px);border-color:var(--acc);color:var(--ink)}
 .pf-chip i{font:700 12px/1 Inter,system-ui,sans-serif;font-style:normal;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--card2);color:var(--ink3);padding:0 6px;box-sizing:border-box}
@@ -738,6 +738,7 @@ class Component extends DCLogic {
     super(props);
     this.state = { theme: 'light', paused: false, vis: {}, curLab: '', curHov: false };
     this.ap = {};
+    try { document.addEventListener('change', function (e) { var t = e.target; if (!t || !t.classList || !t.classList.contains('pf-in')) return; requestAnimationFrame(function () { var pr = document.getElementById('projects'), bar = document.querySelector('.pf-bar'); if (!pr || !bar) return; var off = getComputedStyle(bar).position === 'sticky' ? bar.getBoundingClientRect().bottom + 12 : 96, top = pr.getBoundingClientRect().top; if (top < off) window.scrollBy(0, top - off); }); }); } catch (x) {}
     var DEF = { flow: 3.4, stage: 5, decisions: 4.5, arc: 2.8 };
     var self = this;
     SPEC.sections.forEach(function (sec, i) {
