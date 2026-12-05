@@ -122,3 +122,8 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Plan It: "The choice" is a vertical phone screen with 3/6/9 month radios (promo banner only on the 6 month term); screens are a style-B flow chart (`tools/flowchart/pi_chart.py`, wide and tall SVG); "Where the promo lands" removed, its facts live as pills in the flow.
 - Financial Relief Program: Design wants / Shared goal / Product wants as converging chips and a green goal card; "The funnel data" leads with two before-to-after tiles, paired-bar drop-off rows (How it works shown amber, "More drop"), full funnel chart after; the starting-the-journey -2% / -4% moved to the footnote.
 - Payments Mexico: Classic vs Uplifted as an icon comparison grid.
+
+## 5 Dec, review apply, part 4 (canvas v270, local, not pushed)
+- Home: globe pins show a tooltip with the full country name on hover, focus and select (`data-name` + `.gpin::before`). "Impactful" filter chip removed from Home and Work (no `data-im` filtering left in CSS).
+- Onboarding: hero phone is an auto-played, looping demo (inert phone, Pause and Replay, starts in view, paused under reduced motion); the seven screens are two lanes (before the form, the three-step form) with grey connectors and smaller phones; Prototype card is full width below.
+- Bulk Payment: five call cards cut to one short line each; takeaways are four icon rows (learned / showed up here).
