@@ -1,0 +1,15 @@
+# Wayreel
+
+> Wayreel turns photos into a "journey" video: photos stand on signposts along a winding road, ocean route, flight path, clouds, planet or space. Free, private, runs in the browser. Export MP4/WebM for Instagram, LinkedIn, YouTube, X or embed on a website.
+
+- Studio (editor): https://wayreel.vercel.app/studio
+- Guide: https://wayreel.vercel.app/guide
+- Glossary: https://wayreel.vercel.app/glossary
+- Claude skill (SKILL.md): https://wayreel.vercel.app/skill/SKILL.md
+- Engine for embeds and API: https://wayreel.vercel.app/assets/wayreel.js
+
+## Facts
+- Scenes: road, ocean, flight, clouds, space, planet.
+- Edges: soft fade or hard cut. Callouts: sign plate, bubble or off. Frame sizes: Reel 1080x1920, 4:5 1080x1350, square 1080x1080, 16:9 1920x1080, custom up to 4096 px.
+- Photos never leave the device. No account.
+- Style link format: https://wayreel.vercel.app/studio#cfg=<base64url JSON of the config>. Full config keys are in the SKILL.md.
