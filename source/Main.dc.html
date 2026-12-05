@@ -703,22 +703,13 @@ footer a.pill:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .mo2-hd{display:flex;flex-direction:column;gap:14px}
 .mo2-ctl{display:flex;align-items:center;gap:14px;flex-wrap:wrap;row-gap:6px}
 .mo2-hint{font-size:15px;color:var(--ink3)}
-.mo2-ct{font-family:'Space Grotesk',system-ui,sans-serif;font-size:15px;font-weight:600;letter-spacing:.04em;color:var(--ink2);font-variant-numeric:tabular-nums}
-.mo2-ct i{font-style:normal;color:var(--ink3);font-weight:500}
 .mo2-pp{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none;transition:border-color .25s ease,color .25s ease}
 .mo2-pp:hover{border-color:var(--acc);color:var(--acc)}
 .mo2-pp:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .mo2-pp .pl{display:none}.mo.is-paused .mo2-pp .pa{display:none}.mo.is-paused .mo2-pp .pl{display:block}
-.mo2-stage{--mh:clamp(470px,44vw,600px);--pw:clamp(200px,20vw,268px);--lw:clamp(290px,30vw,400px);position:relative;height:var(--mh);min-width:0;box-sizing:border-box}
-.mo2-f{--k:0;--w:var(--lw);--r:-2deg;position:absolute;left:50%;top:50%;width:var(--w);margin:0;cursor:pointer;z-index:calc(10 - var(--k));transform:translate(calc(-50% - 70px + var(--k) * 48px),calc(-50% + var(--k) * 10px)) rotate(var(--r)) scale(calc(1 - var(--k) * .05));opacity:calc(1 - var(--k) * .2);transition:transform .8s cubic-bezier(.22,.61,.36,1),opacity .6s ease}
-.mo2-f.mo2-p{--w:var(--pw)}
-.mo2-f:nth-of-type(2){--r:2.5deg}.mo2-f:nth-of-type(3){--r:-1deg}.mo2-f:nth-of-type(4){--r:3deg}.mo2-f:nth-of-type(5){--r:-3deg}
-.mo2-f[data-k="4"]{opacity:0;pointer-events:none}
-.mo2-f.out{transform:translate(calc(-50% - 150%),calc(-50% - 4%)) rotate(-14deg);opacity:0;transition-duration:.5s}
-.mo2-f:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:20px}
-.mo2-c{padding:8px 8px 0;border-radius:20px;background:var(--card);box-shadow:0 24px 48px -24px rgba(20,24,40,.5),0 2px 6px rgba(20,24,40,.06);transition:transform .35s ease}
-.mo2-f[data-k="0"]:hover .mo2-c{transform:translateY(-6px)}
-.mo2-c figcaption{transition:opacity .5s ease}.mo2-f:not([data-k="0"]) figcaption{opacity:0}
+.mo2-stage{position:relative;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px;align-items:start}
+.mo2-f{margin:0}
+.mo2-c{padding:8px 8px 0;border-radius:20px;background:var(--card);box-shadow:var(--e2)}
 .mo2-i{overflow:hidden;border-radius:14px;line-height:0}
 .mo2-i img{display:block;width:100%;height:auto}
 .mo2-c figcaption{display:flex;flex-direction:column;gap:2px;padding:12px 6px 14px}
@@ -726,10 +717,26 @@ footer a.pill:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .mo2-c figcaption small{font-size:13px;color:var(--ink3)}
 .mo2-still .mo2-w{grid-template-columns:minmax(0,1fr)}
 .mo2-still .mo2-ctl{display:none}
-.mo2-still .mo2-stage{height:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px;align-items:start}
-.mo2-still .mo2-f{position:static;width:auto!important;transform:none;opacity:1}
-@media (max-width:900px){.mo2-w{grid-template-columns:minmax(0,1fr)}.mo2-stage{--mh:clamp(500px,128vw,560px);--pw:clamp(190px,56vw,250px);--lw:clamp(260px,76vw,340px)}.mo2-f{transform:translate(calc(-50% - 24px + var(--k) * 24px),calc(-50% + var(--k) * 10px)) rotate(var(--r)) scale(calc(1 - var(--k) * .05))}.mo2-f.out{transform:translate(calc(-50% - 130%),calc(-50% - 4%)) rotate(-14deg)}}
-@media (prefers-reduced-motion:reduce){.mo2-f{transition:none}}
+.dr-view,.dr-cap{display:none}
+.dr-on .mo2-stage{display:block;height:clamp(480px,44vw,600px)}
+.dr-on .mo2-f{display:none}
+.dr-on .dr-view{display:block;position:absolute;inset:0;overflow:hidden;border-radius:28px;background:color-mix(in srgb,var(--ink) 2%,var(--card));box-shadow:var(--e2);perspective:600px;contain:layout paint}
+.dr-world{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;will-change:transform}
+.dr-world>*{position:absolute;left:0;top:0;transform-origin:0 0}
+.dr-w{height:600px;background:color-mix(in srgb,var(--ink) calc(var(--sh,6) * 1%),var(--card))}
+.dr-w::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42px;background:color-mix(in srgb,var(--ink) 15%,var(--card))}
+.dr-f{background:color-mix(in srgb,var(--ink) 4.5%,var(--card))}
+.dr-d{background:color-mix(in srgb,var(--ink) 22%,var(--card));border-radius:3px}
+.dr-ph{box-sizing:border-box;padding:6px;background:var(--card);border-radius:12px;box-shadow:0 12px 26px -14px rgba(20,24,40,.45)}
+.dr-ph img{display:block;width:100%;height:auto;border-radius:8px}
+.dr-fog{display:none}
+.dr-on .dr-fog{display:block;position:absolute;left:34%;top:30%;width:32%;height:32%;border-radius:50%;pointer-events:none;background:var(--card);filter:blur(34px);opacity:.92}
+.dr-on .dr-cap{display:flex;flex-direction:column;gap:2px;position:absolute;left:18px;bottom:18px;z-index:3;min-width:150px;max-width:calc(100% - 36px);padding:12px 16px;border-radius:16px;background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:var(--e1)}
+.dr-cap b{font-family:'Space Grotesk',system-ui,sans-serif;font-size:17px;font-weight:600;line-height:1.25;color:var(--ink)}
+.dr-cap span{font-size:13px;color:var(--ink3)}
+.dr-cap.sw{animation:drC .6s cubic-bezier(.22,.61,.36,1) both}
+@keyframes drC{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.mo2-w{grid-template-columns:minmax(0,1fr)}.dr-on .mo2-stage{height:clamp(440px,118vw,520px)}}
 /*mo2-end*/
 /*end-ph*/
 /*xs*/#top .hero-g{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,min(540px,44vw));column-gap:clamp(32px,4vw,64px)!important;row-gap:clamp(24px,3vw,40px)!important;align-items:stretch}
@@ -1429,9 +1436,9 @@ html:has(#pf-sv:checked) .pf-g-more,html:has(#pf-ft:checked) .pf-g-more,html:has
   <div class="wrap mo2-w">
     <div class="mo2-side">
       <div class="mo2-hd"><span class="kick">Moments</span><h2 class="h2 hd" style="max-width: 760px">Between the projects, <span class="em">the people.</span></h2></div>
-      <div class="mo2-ctl"><button type="button" class="mo2-pp" aria-label="Pause photos" aria-pressed="false"><svg class="pa" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="pl" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></button><span class="mo2-ct" aria-hidden="true"><b>01</b> <i>/ 05</i></span><span class="mo2-hint">Tap the stack to flip through.</span></div>
+      <div class="mo2-ctl"><button type="button" class="mo2-pp" aria-label="Pause photos" aria-pressed="false"><svg class="pa" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="pl" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></button><span class="mo2-hint">Pause to read a caption.</span></div>
     </div>
-    <div class="mo2-stage"><figure class="mo2-f mo2-p" style="--k:0" data-k="0" data-d="DesignUp26"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/85a4e859201f1c441d900d5e0c42fc2b" alt="Rakhesh smiling and pointing at a giant yellow upward-arrow installation." width="900" height="1600" decoding="async"></div><figcaption><span>Pointing the way up</span><small>DesignUp26</small></figcaption></div></figure><figure class="mo2-f" style="--k:1" data-k="1" data-d="03 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/d4dba8c9263c4679b096347eb8ea8791" alt="A speaker on a conference stage in front of a screen of colored dot rows, with the audience in the foreground." width="1400" height="788" decoding="async"></div><figcaption><span>A session at DesignUp26</span><small>03 Oct 2026</small></figcaption></div></figure><figure class="mo2-f" style="--k:2" data-k="2" data-d="03 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/85d054476d6f35fde3277619ec78d083" alt="Rakhesh in conversation with a conference speaker in green-framed glasses." width="1400" height="788" decoding="async"></div><figcaption><span>In conversation with a speaker</span><small>03 Oct 2026</small></figcaption></div></figure><figure class="mo2-f mo2-p" style="--k:3" data-k="3" data-d="04 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/490ef014973f23170fe81a6a5aec317d" alt="Selfie of Rakhesh with George Aye, a DesignUp speaker, in the conference hall." width="900" height="1597" decoding="async"></div><figcaption><span>With George Aye, DesignUp speaker</span><small>04 Oct 2026</small></figcaption></div></figure><figure class="mo2-f" style="--k:4" data-k="4" data-d="15 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/5dc6efbe5bec9a456e91aa9f27701a0d" alt="A packed conference hall facing a large stage with the CONFIG logo and beams of colored light." width="1500" height="844" decoding="async"></div><figcaption><span>The Config hall</span><small>15 Oct 2026</small></figcaption></div></figure></div>
+    <div class="mo2-stage"><figure class="mo2-f mo2-p" style="--k:0" data-k="0" data-d="DesignUp26"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/85a4e859201f1c441d900d5e0c42fc2b" alt="Rakhesh smiling and pointing at a giant yellow upward-arrow installation." width="900" height="1600" decoding="async"></div><figcaption><span>Pointing the way up</span><small>DesignUp26</small></figcaption></div></figure><figure class="mo2-f" style="--k:1" data-k="1" data-d="03 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/d4dba8c9263c4679b096347eb8ea8791" alt="A speaker on a conference stage in front of a screen of colored dot rows, with the audience in the foreground." width="1400" height="788" decoding="async"></div><figcaption><span>A session at DesignUp26</span><small>03 Oct 2026</small></figcaption></div></figure><figure class="mo2-f" style="--k:2" data-k="2" data-d="03 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/85d054476d6f35fde3277619ec78d083" alt="Rakhesh in conversation with a conference speaker in green-framed glasses." width="1400" height="788" decoding="async"></div><figcaption><span>In conversation with a speaker</span><small>03 Oct 2026</small></figcaption></div></figure><figure class="mo2-f mo2-p" style="--k:3" data-k="3" data-d="04 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/490ef014973f23170fe81a6a5aec317d" alt="Selfie of Rakhesh with George Aye, a DesignUp speaker, in the conference hall." width="900" height="1597" decoding="async"></div><figcaption><span>With George Aye, DesignUp speaker</span><small>04 Oct 2026</small></figcaption></div></figure><figure class="mo2-f" style="--k:4" data-k="4" data-d="15 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/_blob/5dc6efbe5bec9a456e91aa9f27701a0d" alt="A packed conference hall facing a large stage with the CONFIG logo and beams of colored light." width="1500" height="844" decoding="async"></div><figcaption><span>The Config hall</span><small>15 Oct 2026</small></figcaption></div></figure><div class="dr-view" aria-hidden="true"><div class="dr-world"></div><div class="dr-fog"></div></div><div class="dr-cap" aria-live="off"><b></b><span></span></div></div>
   </div>
 </section>
 <!--/moments-->
@@ -1725,23 +1732,78 @@ class Component extends DCLogic {
         });
         var tk = 0; window.addEventListener('scroll', function () { if (!tk) { tk = 1; requestAnimationFrame(function () { tk = 0; par(); }); } }, { passive: true }); par();
 
-        // ---- Moments: a stack of prints, the top one flies off to the back
-        var st = mo.querySelector('.mo2-stage'), fs = [].slice.call(mo.querySelectorAll('.mo2-f')), pp = mo.querySelector('.mo2-pp'), ct = mo.querySelector('.mo2-ct b'), N = fs.length;
-        if (reduce) { mo.classList.add('mo2-still'); return; }
-        var ord = fs.map(function (f, j) { return j; }), hov = false, busy = false;
-        function render() { ord.forEach(function (j, k) { fs[j].style.setProperty('--k', k); fs[j].setAttribute('data-k', k); fs[j].setAttribute('tabindex', k ? '-1' : '0'); }); if (ct) ct.textContent = '0' + (ord[0] + 1); }
-        function next() { if (busy) return; busy = true; var t = fs[ord[0]]; t.classList.add('out'); setTimeout(function () { ord.push(ord.shift()); t.classList.remove('out'); render(); busy = false; }, 420); }
-        function bring(j) { if (busy || ord[0] === j) return; var n = 0; while (ord[0] !== j && n++ < N) ord.push(ord.shift()); render(); }
-        fs.forEach(function (f, j) {
-          f.setAttribute('role', 'button'); f.setAttribute('aria-label', 'Photo ' + (j + 1) + ' of ' + N + ', flip to the next');
-          f.addEventListener('click', function () { if (ord[0] === j) next(); else bring(j); });
-          f.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (ord[0] === j) next(); } });
+        // ---- Moments: a slow drive down a winding ramp, photos on the walls
+        var st = mo.querySelector('.mo2-stage'), fs = [].slice.call(mo.querySelectorAll('.mo2-f')), pp = mo.querySelector('.mo2-pp');
+        var vw = mo.querySelector('.dr-view'), wd = mo.querySelector('.dr-world'), cap = mo.querySelector('.dr-cap');
+        if (reduce || !fs.length || !vw || !wd || !cap) { mo.classList.add('mo2-still'); return; }
+        var capT = cap.querySelector('b'), capD = cap.querySelector('span');
+        var W = 520, WH = 600, DS = 60, AHEAD = 2700, BACK = 200, P = 3200, A = .75, OM = 2 * Math.PI / P, SP = 800, SP0 = 900, V = 340, FY = 130, STEP = 5;
+        function th(s) { return A * Math.sin(OM * s); }
+        function kp(s) { return A * OM * Math.cos(OM * s); }
+        var NS = Math.round(P / STEP), PX = [0], PZ = [0];
+        for (var q = 0; q < NS; q++) { var t0 = th(q * STEP + STEP / 2); PX.push(PX[q] + Math.sin(t0) * STEP); PZ.push(PZ[q] + Math.cos(t0) * STEP); }
+        var XP = PX[NS], ZP = PZ[NS];
+        function pos(s) { var m = Math.floor(s / P), r = (s - m * P) / STEP, i = Math.min(Math.floor(r), NS - 1), f = r - i; return [PX[i] + (PX[i + 1] - PX[i]) * f + m * XP, PZ[i] + (PZ[i + 1] - PZ[i]) * f + m * ZP]; }
+        function mk(c) { var e = document.createElement('div'); e.className = c; wd.appendChild(e); return e; }
+        function tr(x, y, z, r) { return 'translate3d(' + x.toFixed(1) + 'px,' + y + 'px,' + z.toFixed(1) + 'px) ' + r + ' translate(-50%,-50%)'; }
+        var NSEG = Math.ceil((AHEAD + BACK) / DS) + 2, sc = 300, segs = [];
+        function wp(s, sg) { var p = pos(s), t = th(s); return [p[0] + sg * Math.cos(t) * W / 2, p[1] - sg * Math.sin(t) * W / 2]; }
+        function putWall(el, j, sg) {
+          var A0 = wp(j * DS, sg), B0 = wp(j * DS + DS, sg), dx = B0[0] - A0[0], dz = B0[1] - A0[1], len = Math.sqrt(dx * dx + dz * dz), ps = Math.atan2(dx, dz), lam = -.55 * Math.cos(ps) - .83 * Math.sin(ps);
+          el.style.width = (len + 2) + 'px'; el.style.setProperty('--sh', (sg < 0 ? 10 - 3 * lam : 13 + 3 * lam).toFixed(2));
+          el.style.transform = tr((A0[0] + B0[0]) / 2, FY - WH / 2, -(A0[1] + B0[1]) / 2, 'rotateY(' + (90 - ps * 180 / Math.PI + (sg > 0 ? 180 : 0)) + 'deg)');
+        }
+        function putSeg(g) {
+          var sm = g.j * DS + DS / 2, p = pos(sm), t = th(sm), k = kp(sm), d = t * 180 / Math.PI;
+          putWall(g.l, g.j, -1); putWall(g.r, g.j, 1);
+          g.f.style.height = (DS + 8 + W / 2 * Math.abs(k) * DS) + 'px';
+          g.f.style.transform = tr(p[0], FY, -p[1], 'rotateY(' + (-d) + 'deg) rotateX(90deg)');
+          g.d.style.display = (g.j % 2) ? 'none' : 'block';
+          g.d.style.transform = tr(p[0], FY - 2, -p[1], 'rotateY(' + (-d) + 'deg) rotateX(90deg)');
+        }
+        for (var u = 0; u < NSEG; u++) {
+          var g = { j: Math.floor((sc - BACK) / DS) + u, l: mk('dr-w'), r: mk('dr-w'), f: mk('dr-f'), d: mk('dr-d') };
+          g.f.style.width = (W + 40) + 'px'; g.d.style.width = '8px'; g.d.style.height = (DS * .45) + 'px'; segs.push(g); putSeg(g);
+        }
+        var NP = fs.length, phs = fs.map(function (f, e) {
+          var im = f.querySelector('img'), por = f.classList.contains('mo2-p'), pw = por ? 235 : 400, w = +im.getAttribute('width') || 1400, h = +im.getAttribute('height') || 788;
+          var el = mk('dr-ph'), c = im.cloneNode(); c.removeAttribute('loading'); c.setAttribute('alt', ''); el.appendChild(c);
+          el.style.width = (pw + 12) + 'px'; el.style.opacity = 0;
+          return { el: el, m: 0, e: e, ph: pw * h / w + 12, t: f.querySelector('figcaption span').textContent, dt: f.getAttribute('data-d') || '', op: -1 };
         });
-        st.addEventListener('mouseenter', function () { hov = true; }); st.addEventListener('mouseleave', function () { hov = false; });
-        setInterval(function () { if (hov || mo.classList.contains('is-paused') || mo.classList.contains('is-off')) return; next(); }, 3600);
-        pp.addEventListener('click', function () { var on = mo.classList.toggle('is-paused'); pp.setAttribute('aria-pressed', on ? 'true' : 'false'); pp.setAttribute('aria-label', on ? 'Play photos' : 'Pause photos'); });
-        mo.classList.add('is-off');
-        if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { mo.classList.toggle('is-off', !es[0].isIntersecting); }, { threshold: .25 }).observe(mo); else mo.classList.remove('is-off');
+        function sOf(o) { return SP0 + (o.e + NP * o.m) * SP; }
+        function putPh(o) {
+          var i = o.e + NP * o.m, s = SP0 + i * SP, p = pos(s), t = th(s), c = Math.cos(t), sn = Math.sin(t), a = 90 - t * 180 / Math.PI, L = (i % 2 === 0), off = W / 2 - 8;
+          o.el.style.transform = L ? tr(p[0] - c * off, -85, -(p[1] + sn * off), 'rotateY(' + a + 'deg)') : tr(p[0] + c * off, -85, -(p[1] - sn * off), 'rotateY(' + (a + 180) + 'deg)');
+        }
+        phs.forEach(function (o) { putPh(o); });
+        var curCap = -1;
+        function render() {
+          segs.forEach(function (g) { if (g.j * DS + DS < sc - BACK) { g.j += NSEG; putSeg(g); } var h = g.j * DS + DS < sc + 300; if (h !== g.h) { g.h = h; g.l.style.visibility = g.r.style.visibility = h ? 'hidden' : 'visible'; } });
+          var best = -1, bd = 1e9;
+          phs.forEach(function (o, n) {
+            if (sOf(o) < sc - 300) { o.m++; putPh(o); }
+            var d = sOf(o) - sc, op = Math.max(0, Math.min(1, (AHEAD - 250 - d) / 500)); op = Math.round(op * 50) / 50;
+            if (op !== o.op) { o.op = op; o.el.style.opacity = op; }
+            if (d > -250 && d < 1100 && Math.abs(d - 350) < bd) { bd = Math.abs(d - 350); best = n; }
+          });
+          if (best > -1 && best !== curCap) { curCap = best; capT.textContent = phs[best].t; capD.textContent = phs[best].dt; cap.classList.remove('sw'); void cap.offsetWidth; cap.classList.add('sw'); }
+          var pc = pos(sc), yaw = th(sc + 140) * 180 / Math.PI, roll = kp(sc) * 1200, bob = Math.sin(sc * .02) * 2.5;
+          wd.style.transform = 'rotateZ(' + roll.toFixed(2) + 'deg) rotateY(' + yaw.toFixed(2) + 'deg) translate3d(' + (-pc[0]).toFixed(1) + 'px,' + bob.toFixed(1) + 'px,' + pc[1].toFixed(1) + 'px)';
+        }
+        function fit() { var w = vw.clientWidth; if (w) vw.style.perspective = Math.round(w * .95) + 'px'; }
+        fit(); if ('ResizeObserver' in window) new ResizeObserver(fit).observe(vw); else window.addEventListener('resize', fit);
+        mo.classList.add('dr-on'); st.setAttribute('role', 'img'); st.setAttribute('aria-label', 'Photos from DesignUp26 and Config, passing by on a winding ramp in a loop.');
+        var speed = 1, tgt = 1, last = 0, on = false, raf = 0;
+        function frame(ts) {
+          raf = 0; if (!on) return;
+          var dt = Math.min(.05, (ts - last) / 1000 || 0); last = ts; speed += (tgt - speed) * Math.min(1, dt * 4); if (tgt === 0 && speed < .002) speed = 0;
+          sc += V * speed * dt; render();
+          if (speed > 0 || tgt > 0) raf = requestAnimationFrame(frame);
+        }
+        function kick() { if (on && !raf) { last = performance.now(); raf = requestAnimationFrame(frame); } }
+        pp.addEventListener('click', function () { var p = mo.classList.toggle('is-paused'); tgt = p ? 0 : 1; pp.setAttribute('aria-pressed', p ? 'true' : 'false'); pp.setAttribute('aria-label', p ? 'Resume the drive' : 'Pause the drive'); kick(); });
+        if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { on = es[0].isIntersecting; if (on) kick(); }, { threshold: .15 }).observe(mo); else { on = true; kick(); }
         render();
       }
       init(0);
