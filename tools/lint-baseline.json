@@ -93,9 +93,9 @@
   "thick_border": 26
  },
  "PlanItPromoPricing": {
-  "border_1px": 124,
+  "border_1px": 123,
   "gradient_other": 11,
-  "hex_off_token": 167,
+  "hex_off_token": 165,
   "outline": 1,
   "thick_border": 27
  },

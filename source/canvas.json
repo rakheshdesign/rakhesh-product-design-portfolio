@@ -40,7 +40,7 @@
     },
     "FinancialReliefProgram.dc.html": {
       "expand": "fill",
-      "h": 13568,
+      "h": 13803,
       "is_interactive": true,
       "title": "Case — Financial Relief Program",
       "w": 1440,
@@ -121,7 +121,7 @@
     },
     "PaymentsMexico.dc.html": {
       "expand": "fill",
-      "h": 9772,
+      "h": 10028,
       "is_interactive": true,
       "title": "Case — Payments, Mexico",
       "w": 1440,
@@ -130,7 +130,7 @@
     },
     "PlanItPromoPricing.dc.html": {
       "expand": "fill",
-      "h": 11334,
+      "h": 10022,
       "is_interactive": true,
       "title": "Case — Plan It Promo Pricing",
       "w": 1440,

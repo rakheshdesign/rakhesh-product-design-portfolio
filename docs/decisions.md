@@ -116,3 +116,9 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Gravity "How it works": five step cards with chips and arrows (`hw-*`), replaces the radio picker. Chevron arrows use clip-path (thick_border ratchet).
 - Gravity reel: Instagram embed iframe (`/reel/DfZbvfBy6ug/embed/`) in the page; retitled, chips, secondary "Open on Instagram" button. Embed loads in a real browser but was not previewed in the page (sandbox has no network). Fallback if it ever fails: host the MP4 (needs the file from Rakhesh).
 - Portfolio-wide long-text audit (`/tmp` script, paragraphs over 150 chars): what remains is mainly X-Y-Z impact statements (required format) and mock UI text.
+
+
+## 5 Dec, review apply, part 3 (canvas v269, local, not pushed)
+- Plan It: "The choice" is a vertical phone screen with 3/6/9 month radios (promo banner only on the 6 month term); screens are a style-B flow chart (`tools/flowchart/pi_chart.py`, wide and tall SVG); "Where the promo lands" removed, its facts live as pills in the flow.
+- Financial Relief Program: Design wants / Shared goal / Product wants as converging chips and a green goal card; "The funnel data" leads with two before-to-after tiles, paired-bar drop-off rows (How it works shown amber, "More drop"), full funnel chart after; the starting-the-journey -2% / -4% moved to the footnote.
+- Payments Mexico: Classic vs Uplifted as an icon comparison grid.
