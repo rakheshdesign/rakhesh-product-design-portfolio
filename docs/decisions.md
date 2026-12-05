@@ -95,3 +95,6 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - 04 The evidence: the six market beats are now CSS radio tabs (Scale, Planning, Parents, Money, The invitation, Ecosystem), same content, sources card always visible. Page 13,682 to 10,217 px. Tabs use `ev-*` and `mkev0..5`.
 - The journey: a five-stage path with a segmented progress bar, the live studio as a filled card and four "Building" cards (`sj-*`). My part: "What I owned" list plus a "Built with AI" panel (`ow2-*`). Same facts.
 - Arc rail now has five items (5 columns above 900 px).
+
+## 5 Dec 2026: call cards in the Localization style (canvas v263, local commit, not pushed)
+- SourcX, Gravity and Mechanical Design call cards used a Why / The call / What it gives list. They now match Localization Automation: Call pill, title, a muted why line over the call, and a green "→ what it gives" chip (`.how .wy`, `.gv`). Same words. ShubhViva, Plan It, Financial Verification, Mexico and Generic Medicine already used this card.

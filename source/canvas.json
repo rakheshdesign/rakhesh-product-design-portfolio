@@ -67,7 +67,7 @@
     },
     "GravityDeck.dc.html": {
       "expand": "fill",
-      "h": 8340,
+      "h": 8281,
       "is_interactive": true,
       "title": "AI — Gravity",
       "w": 1440,
@@ -103,7 +103,7 @@
     },
     "MechanicalDesign.dc.html": {
       "expand": "fill",
-      "h": 11040,
+      "h": 10994,
       "is_interactive": true,
       "title": "Mechanical Design",
       "w": 1440,
@@ -148,7 +148,7 @@
     },
     "SourcX.dc.html": {
       "expand": "fill",
-      "h": 8619,
+      "h": 8597,
       "is_interactive": true,
       "title": "AI — SourcX",
       "w": 1440,
