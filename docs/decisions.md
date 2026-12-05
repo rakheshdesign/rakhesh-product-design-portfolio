@@ -98,3 +98,6 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 
 ## 5 Dec 2026: call cards in the Localization style (canvas v263, local commit, not pushed)
 - SourcX, Gravity and Mechanical Design call cards used a Why / The call / What it gives list. They now match Localization Automation: Call pill, title, a muted why line over the call, and a green "→ what it gives" chip (`.how .wy`, `.gv`). Same words. ShubhViva, Plan It, Financial Verification, Mexico and Generic Medicine already used this card.
+
+## 5 Dec 2026: no dimming on hover (canvas v265, local commit, not pushed)
+- Rule: hovering one item must never fade its siblings; faded items read as disabled. Removed `opacity` dimming from `#results .card:hover>div:not(:hover)` (all case pages), `.mk-cols ... .mk-col:not(:hover)` (Bulk Payment, Design System Usage, Onboarding, ShubhViva) and the funnel `[data-hi] ... :not(.is-hi)` rules (13 pages). The hovered item keeps its own emphasis (shift, brighter bar, green column, bold label). Do not add new sibling-dimming hovers. Selected-state fades (radio tabs on Bulk Payment) and disabled-looking CTAs in prototypes are left alone.
