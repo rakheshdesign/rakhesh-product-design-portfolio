@@ -13,7 +13,7 @@
     },
     "CanadaExperienceGap.dc.html": {
       "expand": "fill",
-      "h": 11100,
+      "h": 11240,
       "is_interactive": true,
       "title": "Case — Canada Experience Gap",
       "w": 1440,
@@ -40,7 +40,7 @@
     },
     "FinancialReliefProgram.dc.html": {
       "expand": "fill",
-      "h": 13800,
+      "h": 13900,
       "is_interactive": true,
       "title": "Case — Financial Relief Program",
       "w": 1440,
@@ -49,7 +49,7 @@
     },
     "FinancialVerification.dc.html": {
       "expand": "fill",
-      "h": 11270,
+      "h": 11220,
       "is_interactive": true,
       "title": "Case — Financial Verification",
       "w": 1440,
@@ -58,7 +58,7 @@
     },
     "GenericMedicine.dc.html": {
       "expand": "fill",
-      "h": 9280,
+      "h": 9050,
       "is_interactive": true,
       "title": "Case — Generic Medicine (Saveo)",
       "w": 1440,
@@ -67,7 +67,7 @@
     },
     "GravityDeck.dc.html": {
       "expand": "fill",
-      "h": 8650,
+      "h": 8340,
       "is_interactive": true,
       "title": "AI — Gravity",
       "w": 1440,
@@ -76,7 +76,7 @@
     },
     "LocalizationAutomation.dc.html": {
       "expand": "fill",
-      "h": 9400,
+      "h": 9660,
       "is_interactive": true,
       "title": "Proposal — Localization Automation",
       "w": 1440,
@@ -94,7 +94,7 @@
     },
     "ManageCreditLimit.dc.html": {
       "expand": "fill",
-      "h": 13800,
+      "h": 13740,
       "is_interactive": true,
       "title": "Case — Manage Credit Limit",
       "w": 1440,
@@ -103,7 +103,7 @@
     },
     "MechanicalDesign.dc.html": {
       "expand": "fill",
-      "h": 10930,
+      "h": 11040,
       "is_interactive": true,
       "title": "Mechanical Design",
       "w": 1440,
@@ -121,7 +121,7 @@
     },
     "PaymentsMexico.dc.html": {
       "expand": "fill",
-      "h": 9930,
+      "h": 9810,
       "is_interactive": true,
       "title": "Case — Payments, Mexico",
       "w": 1440,
@@ -139,7 +139,7 @@
     },
     "ShubhViva.dc.html": {
       "expand": "fill",
-      "h": 13600,
+      "h": 13750,
       "is_interactive": true,
       "title": "AI — ShubhViva",
       "w": 1440,
@@ -148,7 +148,7 @@
     },
     "SourcX.dc.html": {
       "expand": "fill",
-      "h": 8750,
+      "h": 8820,
       "is_interactive": true,
       "title": "AI — SourcX",
       "w": 1440,
