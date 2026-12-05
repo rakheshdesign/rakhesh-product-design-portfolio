@@ -19,9 +19,9 @@
   "thick_border": 15
  },
  "DigitalChargeVerification": {
-  "border_1px": 169,
+  "border_1px": 167,
   "gradient_other": 13,
-  "hex_off_token": 270,
+  "hex_off_token": 264,
   "outline": 3,
   "thick_border": 41
  },
@@ -69,7 +69,7 @@
  "ManageCreditLimit": {
   "border_1px": 94,
   "gradient_other": 10,
-  "hex_off_token": 369,
+  "hex_off_token": 350,
   "thick_border": 23
  },
  "MechanicalDesign": {

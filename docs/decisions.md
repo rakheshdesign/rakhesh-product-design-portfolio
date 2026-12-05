@@ -66,7 +66,7 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Done 4 Dec 2026: Bulk Payment Figma embed checked on the live page (loads after a few seconds, grey while loading, Open in Figma link works). Word résumé rebuilt from `resume/data.py` (new tagline, designation, links) and an editable Claude Doc made; no old copies were found in the account.
 
 ## Canvas facts that bite
-- The canvas editor's autosave can reset a board height to 8000. `tools/lint.py` flags it. Known heights: BulkPayment 9610, CanadaExperienceGap 11360, DesignSystemUsage 6610, DigitalChargeVerification 19680, FinancialReliefProgram 13900, FinancialVerification 11505, GenericMedicine 9140, GravityDeck 8650, LocalizationAutomation 9720, Main 16330, ManageCreditLimit 13540, MechanicalDesign 10930, Onboarding 7650, PaymentsMexico 10100, PlanItPromoPricing 11120, ShubhViva 14200, SourcX 8750, Work 8570.
+- The canvas editor's autosave can reset a board height to 8000. `tools/lint.py` flags it. Known heights (5 Dec, v260): BulkPayment 9301, CanadaExperienceGap 10781, DesignSystemUsage 6610, DigitalChargeVerification 17444, FinancialReliefProgram 13354, FinancialVerification 10861, GenericMedicine 8923, GravityDeck 8340, LocalizationAutomation 9660, Main 16330, ManageCreditLimit 12650, MechanicalDesign 11040, Onboarding 6925, PaymentsMexico 9646, PlanItPromoPricing 11188, ShubhViva 13750, SourcX 8820, Work 8570.
 - A canvas publish over a hand edit is refused and names the file to re-read; always read the latest first.
 
 ## 5 Dec 2026: review apply, part 1 (canvas v258, local commit, not pushed)
@@ -77,3 +77,11 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Answers from Rakhesh to the review questions (5 Dec): DCV order and compact research approved; MCL "70% wording, 30% design" is an estimate (now labelled "my estimate"); Generic Medicine has no leaders' scene (arc step renamed Design); Bulk Payment stays a walkthrough.
 - DCV restructure, part 1 (canvas v259): order is ask (with challenge clubbed in), research, exploration with finalists and UAT folded in ("One pill per charge won"), design (nine phones in two tabs, "What comes next" at the end), ownership, takeaways. "How I got there" divider and the Observe/Learn/Make strip removed (repeats). Page 19,700 to about 17,400 px. Still to do on DCV: group the seven UAT recommendations, ask stats and targets as one row.
 
+
+## 5 Dec 2026: review apply, part 2 (canvas v260, local commit, not pushed)
+- Single-scene sections no longer carry a second scene sub-header (10 sections across MCL, FRP, Plan It, FV, Mexico and others).
+- Repeats removed: MCL idea section, "Two readings" row and slim system header; FRP "why it works" strip and a 6% figure fix; Plan It, FV and Mexico lost the duplicate "Call 1" (Plan It "Two calls for scale.", FV "Two calls, one path."). Mexico "Call 2" was replaced with a Spanish-copy call inferred from the leaders' bubble and Ownership: confirm with Rakhesh.
+- Canada: increase and decrease shown as tabs. Generic Medicine: "up to 94%" removed from "Earn more on every swap." (not backed in the page), frame CSS in `/* review pass */`.
+- Bulk Payment: result now comes before the prototype, prototype embed is 16:9, kickers renumbered (result 5, prototype 6, takeaways 7). Still a walkthrough, no scenes.
+- Onboarding: the 30% figure sits in the hero tile and the result sentence only (result stat tile removed).
+- Not done, deliberately: DCV UAT grouping and ask chips; Canada UAT/Takeaway merge; FV scenarios strip; Plan It promo toggle; Generic who-benefits merge; MCL control/variant compaction; FRP landing before/after crop. Do each only with a plan, no fact may drop.

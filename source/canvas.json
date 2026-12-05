@@ -4,7 +4,7 @@
   "boards": {
     "BulkPayment.dc.html": {
       "expand": "fill",
-      "h": 9430,
+      "h": 9301,
       "is_interactive": true,
       "title": "Case — Bulk Payment Dashboard (Saveo)",
       "w": 1440,
@@ -13,7 +13,7 @@
     },
     "CanadaExperienceGap.dc.html": {
       "expand": "fill",
-      "h": 11240,
+      "h": 10781,
       "is_interactive": true,
       "title": "Case — Canada Experience Gap",
       "w": 1440,
@@ -31,7 +31,7 @@
     },
     "DigitalChargeVerification.dc.html": {
       "expand": "fill",
-      "h": 17440,
+      "h": 17444,
       "is_interactive": true,
       "title": "Case — Digital Charge Verification",
       "w": 1440,
@@ -40,7 +40,7 @@
     },
     "FinancialReliefProgram.dc.html": {
       "expand": "fill",
-      "h": 13900,
+      "h": 13354,
       "is_interactive": true,
       "title": "Case — Financial Relief Program",
       "w": 1440,
@@ -49,7 +49,7 @@
     },
     "FinancialVerification.dc.html": {
       "expand": "fill",
-      "h": 11220,
+      "h": 10861,
       "is_interactive": true,
       "title": "Case — Financial Verification",
       "w": 1440,
@@ -58,7 +58,7 @@
     },
     "GenericMedicine.dc.html": {
       "expand": "fill",
-      "h": 9050,
+      "h": 8923,
       "is_interactive": true,
       "title": "Case — Generic Medicine (Saveo)",
       "w": 1440,
@@ -94,7 +94,7 @@
     },
     "ManageCreditLimit.dc.html": {
       "expand": "fill",
-      "h": 13740,
+      "h": 12650,
       "is_interactive": true,
       "title": "Case — Manage Credit Limit",
       "w": 1440,
@@ -112,7 +112,7 @@
     },
     "Onboarding.dc.html": {
       "expand": "fill",
-      "h": 7040,
+      "h": 6925,
       "is_interactive": true,
       "title": "Case — Onboarding (Saveo)",
       "w": 1440,
@@ -121,7 +121,7 @@
     },
     "PaymentsMexico.dc.html": {
       "expand": "fill",
-      "h": 9810,
+      "h": 9646,
       "is_interactive": true,
       "title": "Case — Payments, Mexico",
       "w": 1440,
@@ -130,7 +130,7 @@
     },
     "PlanItPromoPricing.dc.html": {
       "expand": "fill",
-      "h": 11540,
+      "h": 11188,
       "is_interactive": true,
       "title": "Case — Plan It Promo Pricing",
       "w": 1440,
