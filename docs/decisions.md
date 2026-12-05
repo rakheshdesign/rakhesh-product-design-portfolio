@@ -85,3 +85,6 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Bulk Payment: result now comes before the prototype, prototype embed is 16:9, kickers renumbered (result 5, prototype 6, takeaways 7). Still a walkthrough, no scenes.
 - Onboarding: the 30% figure sits in the hero tile and the result sentence only (result stat tile removed).
 - Not done, deliberately: DCV UAT grouping and ask chips; Canada UAT/Takeaway merge; FV scenarios strip; Plan It promo toggle; Generic who-benefits merge; MCL control/variant compaction; FRP landing before/after crop. Do each only with a plan, no fact may drop.
+
+## 5 Dec 2026: SourcX client journey (canvas v261, local commit, not pushed)
+- "The client journey" was an interactive picker that read as a UI demo with an empty panel. Rebuilt as "A client's journey on SourcX": five numbered steps (Search, List, Compare, Decide, Commit), each with the client's action and a "SourcX gives" line, same facts as before. CSS `/* journey lane */`, classes `jl-*`; vertical on phones.
