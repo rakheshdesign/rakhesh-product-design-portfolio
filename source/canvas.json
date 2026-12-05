@@ -4,7 +4,7 @@
   "boards": {
     "BulkPayment.dc.html": {
       "expand": "fill",
-      "h": 9610,
+      "h": 9430,
       "is_interactive": true,
       "title": "Case — Bulk Payment Dashboard (Saveo)",
       "w": 1440,
@@ -58,7 +58,7 @@
     },
     "GenericMedicine.dc.html": {
       "expand": "fill",
-      "h": 9140,
+      "h": 9280,
       "is_interactive": true,
       "title": "Case — Generic Medicine (Saveo)",
       "w": 1440,
@@ -121,7 +121,7 @@
     },
     "PaymentsMexico.dc.html": {
       "expand": "fill",
-      "h": 10100,
+      "h": 9930,
       "is_interactive": true,
       "title": "Case — Payments, Mexico",
       "w": 1440,
