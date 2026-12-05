@@ -133,4 +133,4 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Footer rebuilt (`.ft2`): "Jump to" chips (Impact, Work, Proposals, AI builds, About), "Elsewhere" chips (LinkedIn, Behance, Email, Résumé), one status row (availability, clock, engineering side, back to top). Global and Leadership links removed.
 - AI section: orbit replaced by a still isometric three-layer illustration (Process, Evaluate, Product) with labels, no click-to-reveal. Old orbit JS block is dead code, safe to remove later.
 - "Two different skills": rows with name, tag and one line (`.ai2-l`), no paragraph bullets.
-- Moments: "now showing" card (tag, title, date), progress dots, front photo scale 1.22, others dimmed less (`.mo2-now`, `.mo2-dots`).
+- Moments (revised, canvas v272): the first "now showing" card with tags was rejected (he did not want tags). Now a stack of prints: top print shows caption and date, flips off to the back every 3.6 s, tap flips or brings a print up, counter and pause only. No tags anywhere in Moments.
