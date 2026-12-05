@@ -13,7 +13,7 @@
     },
     "CanadaExperienceGap.dc.html": {
       "expand": "fill",
-      "h": 10781,
+      "h": 10995,
       "is_interactive": true,
       "title": "Case — Canada Experience Gap",
       "w": 1440,
@@ -31,7 +31,7 @@
     },
     "DigitalChargeVerification.dc.html": {
       "expand": "fill",
-      "h": 17444,
+      "h": 17658,
       "is_interactive": true,
       "title": "Case — Digital Charge Verification",
       "w": 1440,
@@ -40,7 +40,7 @@
     },
     "FinancialReliefProgram.dc.html": {
       "expand": "fill",
-      "h": 13354,
+      "h": 13568,
       "is_interactive": true,
       "title": "Case — Financial Relief Program",
       "w": 1440,
@@ -49,7 +49,7 @@
     },
     "FinancialVerification.dc.html": {
       "expand": "fill",
-      "h": 10861,
+      "h": 11007,
       "is_interactive": true,
       "title": "Case — Financial Verification",
       "w": 1440,
@@ -58,7 +58,7 @@
     },
     "GenericMedicine.dc.html": {
       "expand": "fill",
-      "h": 8923,
+      "h": 9049,
       "is_interactive": true,
       "title": "Case — Generic Medicine (Saveo)",
       "w": 1440,
@@ -67,7 +67,7 @@
     },
     "GravityDeck.dc.html": {
       "expand": "fill",
-      "h": 8281,
+      "h": 8190,
       "is_interactive": true,
       "title": "AI — Gravity",
       "w": 1440,
@@ -94,7 +94,7 @@
     },
     "ManageCreditLimit.dc.html": {
       "expand": "fill",
-      "h": 12650,
+      "h": 12766,
       "is_interactive": true,
       "title": "Case — Manage Credit Limit",
       "w": 1440,
@@ -103,7 +103,7 @@
     },
     "MechanicalDesign.dc.html": {
       "expand": "fill",
-      "h": 10994,
+      "h": 10903,
       "is_interactive": true,
       "title": "Mechanical Design",
       "w": 1440,
@@ -121,7 +121,7 @@
     },
     "PaymentsMexico.dc.html": {
       "expand": "fill",
-      "h": 9646,
+      "h": 9772,
       "is_interactive": true,
       "title": "Case — Payments, Mexico",
       "w": 1440,
@@ -130,7 +130,7 @@
     },
     "PlanItPromoPricing.dc.html": {
       "expand": "fill",
-      "h": 11188,
+      "h": 11334,
       "is_interactive": true,
       "title": "Case — Plan It Promo Pricing",
       "w": 1440,
@@ -148,7 +148,7 @@
     },
     "SourcX.dc.html": {
       "expand": "fill",
-      "h": 8597,
+      "h": 8505,
       "is_interactive": true,
       "title": "AI — SourcX",
       "w": 1440,

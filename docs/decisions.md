@@ -101,3 +101,6 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 
 ## 5 Dec 2026: no dimming on hover (canvas v265, local commit, not pushed)
 - Rule: hovering one item must never fade its siblings; faded items read as disabled. Removed `opacity` dimming from `#results .card:hover>div:not(:hover)` (all case pages), `.mk-cols ... .mk-col:not(:hover)` (Bulk Payment, Design System Usage, Onboarding, ShubhViva) and the funnel `[data-hi] ... :not(.is-hi)` rules (13 pages). The hovered item keeps its own emphasis (shift, brighter bar, green column, bold label). Do not add new sibling-dimming hovers. Selected-state fades (radio tabs on Bulk Payment) and disabled-looking CTAs in prototypes are left alone.
+
+## 5 Dec 2026: My part / Ownership as two lanes (canvas v266, local commit, not pushed)
+- The 4-tile strip plus 4 team tiles became two lanes (`/* ownership v3 */`, classes `ow3-*`, replaces `/* ownership strip */`): left card "I owned" with numbered rows (bold title, one line, a tag chip with the area or market flags); right soft card "Made real with" listing each partner and what they did. Same facts. Stacks on tablets and phones; a single-partner card (SourcX, Gravity) sits at its natural height. Applies to 11 pages (all cases, SourcX, Gravity, Mechanical). ShubhViva keeps its own `ow2` layout.
