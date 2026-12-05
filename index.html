@@ -898,23 +898,18 @@ footer a.pill:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .mo2-still .mo2-w{grid-template-columns:minmax(0,1fr)}
 .mo2-still .mo2-ctl{display:none}
 .dr-view,.dr-cap{display:none}
-.dr-on .mo2-stage{display:block;height:clamp(480px,44vw,600px)}
+.dr-on .mo2-stage{display:block;height:clamp(480px,46vw,620px)}
 .dr-on .mo2-f{display:none}
-.dr-on .dr-view{display:block;position:absolute;inset:0;overflow:hidden;border-radius:28px;background:color-mix(in srgb,var(--ink) 2%,var(--card));box-shadow:var(--e2);perspective:600px;contain:layout paint}
+.dr-on .dr-view{display:block;position:absolute;inset:0;overflow:hidden;perspective:600px;contain:layout paint}
 .dr-world{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;will-change:transform}
 .dr-world>*{position:absolute;left:0;top:0;transform-origin:0 0}
-.dr-w{height:600px;background:color-mix(in srgb,var(--ink) calc(var(--sh,6) * 1%),var(--card))}
-.dr-w::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42px;background:color-mix(in srgb,var(--ink) 15%,var(--card))}
-.dr-f{background:color-mix(in srgb,var(--ink) 4.5%,var(--card))}
-.dr-d{background:color-mix(in srgb,var(--ink) 22%,var(--card));border-radius:3px}
-.dr-ph{box-sizing:border-box;padding:6px;background:var(--card);border-radius:12px;box-shadow:0 12px 26px -14px rgba(20,24,40,.45)}
-.dr-ph img{display:block;width:100%;height:auto;border-radius:8px}
-.dr-fog{display:none}
-.dr-on .dr-fog{display:block;position:absolute;left:34%;top:30%;width:32%;height:32%;border-radius:50%;pointer-events:none;background:var(--card);filter:blur(34px);opacity:.92}
-.dr-on .dr-cap{display:flex;flex-direction:column;gap:2px;position:absolute;left:18px;bottom:18px;z-index:3;min-width:150px;max-width:calc(100% - 36px);padding:12px 16px;border-radius:16px;background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:var(--e1)}
-.dr-cap b{font-family:'Space Grotesk',system-ui,sans-serif;font-size:17px;font-weight:600;line-height:1.25;color:var(--ink)}
-.dr-cap span{font-size:13px;color:var(--ink3)}
-.dr-cap.sw{animation:drC .6s cubic-bezier(.22,.61,.36,1) both}
+.dr-d{width:14px;height:70px;border-radius:7px;background:color-mix(in srgb,var(--ink) 20%,var(--bg2))}
+.dr-ph{will-change:transform,opacity}
+.dr-ph img{display:block;width:100%;height:auto;border-radius:10px}
+.dr-on .dr-cap{display:flex;flex-direction:column;gap:3px;min-height:52px}
+.dr-cap b{font-family:'Space Grotesk',system-ui,sans-serif;font-size:20px;font-weight:600;line-height:1.25;color:var(--ink)}
+.dr-cap span{font-size:14px;color:var(--ink3)}
+.dr-cap.sw{animation:drC .7s cubic-bezier(.22,.61,.36,1) both}
 @keyframes drC{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (max-width:900px){.mo2-w{grid-template-columns:minmax(0,1fr)}.dr-on .mo2-stage{height:clamp(440px,118vw,520px)}}
 /*mo2-end*/
@@ -1616,9 +1611,9 @@ html:has(#pf-sv:checked) .pf-g-more,html:has(#pf-ft:checked) .pf-g-more,html:has
   <div class="wrap mo2-w">
     <div class="mo2-side">
       <div class="mo2-hd"><span class="kick">Moments</span><h2 class="h2 hd" style="max-width: 760px">Between the projects, <span class="em">the people.</span></h2></div>
-      <div class="mo2-ctl"><button type="button" class="mo2-pp" aria-label="Pause photos" aria-pressed="false"><svg class="pa" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="pl" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></button><span class="mo2-hint">Pause to read a caption.</span></div>
+      <div class="mo2-ctl"><button type="button" class="mo2-pp" aria-label="Pause photos" aria-pressed="false"><svg class="pa" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="pl" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg></button><span class="mo2-hint">Pause to look closer.</span></div><div class="dr-cap" aria-live="off"><b></b><span></span></div>
     </div>
-    <div class="mo2-stage"><figure class="mo2-f mo2-p" style="--k:0" data-k="0" data-d="DesignUp26"><div class="mo2-c"><div class="mo2-i"><img src="/img/a6158087d86d.webp" alt="Rakhesh smiling and pointing at a giant yellow upward-arrow installation." width="900" height="1600" decoding="async"></div><figcaption><span>Pointing the way up</span><small>DesignUp26</small></figcaption></div></figure><figure class="mo2-f" style="--k:1" data-k="1" data-d="03 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/img/1a67e869f91c.webp" alt="A speaker on a conference stage in front of a screen of colored dot rows, with the audience in the foreground." width="1400" height="788" decoding="async"></div><figcaption><span>A session at DesignUp26</span><small>03 Oct 2026</small></figcaption></div></figure><figure class="mo2-f" style="--k:2" data-k="2" data-d="03 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/img/bb5f91276c39.webp" alt="Rakhesh in conversation with a conference speaker in green-framed glasses." width="1400" height="788" decoding="async"></div><figcaption><span>In conversation with a speaker</span><small>03 Oct 2026</small></figcaption></div></figure><figure class="mo2-f mo2-p" style="--k:3" data-k="3" data-d="04 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/img/9810c6763721.webp" alt="Selfie of Rakhesh with George Aye, a DesignUp speaker, in the conference hall." width="900" height="1597" decoding="async"></div><figcaption><span>With George Aye, DesignUp speaker</span><small>04 Oct 2026</small></figcaption></div></figure><figure class="mo2-f" style="--k:4" data-k="4" data-d="15 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/img/aada5bc0af8f.webp" alt="A packed conference hall facing a large stage with the CONFIG logo and beams of colored light." width="1500" height="844" decoding="async"></div><figcaption><span>The Config hall</span><small>15 Oct 2026</small></figcaption></div></figure><div class="dr-view" aria-hidden="true"><div class="dr-world"></div><div class="dr-fog"></div></div><div class="dr-cap" aria-live="off"><b></b><span></span></div></div>
+    <div class="mo2-stage"><figure class="mo2-f mo2-p" style="--k:0" data-k="0" data-d="DesignUp26"><div class="mo2-c"><div class="mo2-i"><img src="/img/a6158087d86d.webp" alt="Rakhesh smiling and pointing at a giant yellow upward-arrow installation." width="900" height="1600" decoding="async"></div><figcaption><span>Pointing the way up</span><small>DesignUp26</small></figcaption></div></figure><figure class="mo2-f" style="--k:1" data-k="1" data-d="03 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/img/1a67e869f91c.webp" alt="A speaker on a conference stage in front of a screen of colored dot rows, with the audience in the foreground." width="1400" height="788" decoding="async"></div><figcaption><span>A session at DesignUp26</span><small>03 Oct 2026</small></figcaption></div></figure><figure class="mo2-f" style="--k:2" data-k="2" data-d="03 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/img/bb5f91276c39.webp" alt="Rakhesh in conversation with a conference speaker in green-framed glasses." width="1400" height="788" decoding="async"></div><figcaption><span>In conversation with a speaker</span><small>03 Oct 2026</small></figcaption></div></figure><figure class="mo2-f mo2-p" style="--k:3" data-k="3" data-d="04 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/img/9810c6763721.webp" alt="Selfie of Rakhesh with George Aye, a DesignUp speaker, in the conference hall." width="900" height="1597" decoding="async"></div><figcaption><span>With George Aye, DesignUp speaker</span><small>04 Oct 2026</small></figcaption></div></figure><figure class="mo2-f" style="--k:4" data-k="4" data-d="15 Oct 2026"><div class="mo2-c"><div class="mo2-i"><img src="/img/aada5bc0af8f.webp" alt="A packed conference hall facing a large stage with the CONFIG logo and beams of colored light." width="1500" height="844" decoding="async"></div><figcaption><span>The Config hall</span><small>15 Oct 2026</small></figcaption></div></figure><div class="dr-view" aria-hidden="true"><div class="dr-world"></div></div></div>
   </div>
 </section>
 <!--/moments-->
@@ -1912,77 +1907,76 @@ class Component extends DCLogic {
         });
         var tk = 0; window.addEventListener('scroll', function () { if (!tk) { tk = 1; requestAnimationFrame(function () { tk = 0; par(); }); } }, { passive: true }); par();
 
-        // ---- Moments: a slow drive down a winding ramp, photos on the walls
+        // ---- Moments: photos drift toward you along a winding path, straight on the page background
         var st = mo.querySelector('.mo2-stage'), fs = [].slice.call(mo.querySelectorAll('.mo2-f')), pp = mo.querySelector('.mo2-pp');
         var vw = mo.querySelector('.dr-view'), wd = mo.querySelector('.dr-world'), cap = mo.querySelector('.dr-cap');
         if (reduce || !fs.length || !vw || !wd || !cap) { mo.classList.add('mo2-still'); return; }
         var capT = cap.querySelector('b'), capD = cap.querySelector('span');
-        var W = 520, WH = 600, DS = 60, AHEAD = 2700, BACK = 200, P = 3200, A = .75, OM = 2 * Math.PI / P, SP = 800, SP0 = 900, V = 340, FY = 130, STEP = 5;
+        var OFF = 230, TOE = 22, DS = 120, AHEAD = 2700, BACK = 200, P = 3600, A = .42, OM = 2 * Math.PI / P, SP = 800, SP0 = 900, V = 340, FY = 130, STEP = 5, DP = 600, RAD = 180 / Math.PI;
         function th(s) { return A * Math.sin(OM * s); }
         function kp(s) { return A * OM * Math.cos(OM * s); }
+        function cl(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
         var NS = Math.round(P / STEP), PX = [0], PZ = [0];
         for (var q = 0; q < NS; q++) { var t0 = th(q * STEP + STEP / 2); PX.push(PX[q] + Math.sin(t0) * STEP); PZ.push(PZ[q] + Math.cos(t0) * STEP); }
         var XP = PX[NS], ZP = PZ[NS];
         function pos(s) { var m = Math.floor(s / P), r = (s - m * P) / STEP, i = Math.min(Math.floor(r), NS - 1), f = r - i; return [PX[i] + (PX[i + 1] - PX[i]) * f + m * XP, PZ[i] + (PZ[i + 1] - PZ[i]) * f + m * ZP]; }
         function mk(c) { var e = document.createElement('div'); e.className = c; wd.appendChild(e); return e; }
-        function tr(x, y, z, r) { return 'translate3d(' + x.toFixed(1) + 'px,' + y + 'px,' + z.toFixed(1) + 'px) ' + r + ' translate(-50%,-50%)'; }
-        var NSEG = Math.ceil((AHEAD + BACK) / DS) + 2, sc = 300, segs = [];
-        function wp(s, sg) { var p = pos(s), t = th(s); return [p[0] + sg * Math.cos(t) * W / 2, p[1] - sg * Math.sin(t) * W / 2]; }
-        function putWall(el, j, sg) {
-          var A0 = wp(j * DS, sg), B0 = wp(j * DS + DS, sg), dx = B0[0] - A0[0], dz = B0[1] - A0[1], len = Math.sqrt(dx * dx + dz * dz), ps = Math.atan2(dx, dz), lam = -.55 * Math.cos(ps) - .83 * Math.sin(ps);
-          el.style.width = (len + 2) + 'px'; el.style.setProperty('--sh', (sg < 0 ? 10 - 3 * lam : 13 + 3 * lam).toFixed(2));
-          el.style.transform = tr((A0[0] + B0[0]) / 2, FY - WH / 2, -(A0[1] + B0[1]) / 2, 'rotateY(' + (90 - ps * 180 / Math.PI + (sg > 0 ? 180 : 0)) + 'deg)');
-        }
-        function putSeg(g) {
-          var sm = g.j * DS + DS / 2, p = pos(sm), t = th(sm), k = kp(sm), d = t * 180 / Math.PI;
-          putWall(g.l, g.j, -1); putWall(g.r, g.j, 1);
-          g.f.style.height = (DS + 8 + W / 2 * Math.abs(k) * DS) + 'px';
-          g.f.style.transform = tr(p[0], FY, -p[1], 'rotateY(' + (-d) + 'deg) rotateX(90deg)');
-          g.d.style.display = (g.j % 2) ? 'none' : 'block';
-          g.d.style.transform = tr(p[0], FY - 2, -p[1], 'rotateY(' + (-d) + 'deg) rotateX(90deg)');
-        }
-        for (var u = 0; u < NSEG; u++) {
-          var g = { j: Math.floor((sc - BACK) / DS) + u, l: mk('dr-w'), r: mk('dr-w'), f: mk('dr-f'), d: mk('dr-d') };
-          g.f.style.width = (W + 40) + 'px'; g.d.style.width = '8px'; g.d.style.height = (DS * .45) + 'px'; segs.push(g); putSeg(g);
-        }
+        function tr(x, y, z, r) { return 'translate3d(' + x.toFixed(2) + 'px,' + y + 'px,' + z.toFixed(2) + 'px) ' + r + ' translate(-50%,-50%)'; }
+        var sc = 300, dashes = [], ND = Math.ceil((AHEAD + BACK) / DS) + 2;
+        function putDash(g) { var s = g.j * DS + DS / 2, p = pos(s); g.s = s; g.el.style.transform = tr(p[0], FY, -p[1], 'rotateY(' + (-th(s) * RAD).toFixed(3) + 'deg) rotateX(90deg)'); }
+        for (var u = 0; u < ND; u++) { var g = { j: Math.floor((sc - BACK) / DS) + u, el: mk('dr-d'), op: -1 }; g.el.style.opacity = 0; dashes.push(g); putDash(g); }
         var NP = fs.length, phs = fs.map(function (f, e) {
-          var im = f.querySelector('img'), por = f.classList.contains('mo2-p'), pw = por ? 235 : 400, w = +im.getAttribute('width') || 1400, h = +im.getAttribute('height') || 788;
+          var im = f.querySelector('img'), por = f.classList.contains('mo2-p'), pw = por ? 200 : 340, w = +im.getAttribute('width') || 1400, h = +im.getAttribute('height') || 788;
           var el = mk('dr-ph'), c = im.cloneNode(); c.removeAttribute('loading'); c.setAttribute('alt', ''); el.appendChild(c);
-          el.style.width = (pw + 12) + 'px'; el.style.opacity = 0;
-          return { el: el, m: 0, e: e, ph: pw * h / w + 12, t: f.querySelector('figcaption span').textContent, dt: f.getAttribute('data-d') || '', op: -1 };
+          el.style.width = pw + 'px'; el.style.opacity = 0;
+          return { el: el, m: 0, e: e, pw: pw, t: f.querySelector('figcaption span').textContent, dt: f.getAttribute('data-d') || '', op: -1, s: 0 };
         });
         function sOf(o) { return SP0 + (o.e + NP * o.m) * SP; }
         function putPh(o) {
-          var i = o.e + NP * o.m, s = SP0 + i * SP, p = pos(s), t = th(s), c = Math.cos(t), sn = Math.sin(t), a = 90 - t * 180 / Math.PI, L = (i % 2 === 0), off = W / 2 - 8;
-          o.el.style.transform = L ? tr(p[0] - c * off, -85, -(p[1] + sn * off), 'rotateY(' + a + 'deg)') : tr(p[0] + c * off, -85, -(p[1] - sn * off), 'rotateY(' + (a + 180) + 'deg)');
+          var i = o.e + NP * o.m, s = SP0 + i * SP, p = pos(s), t = th(s), c = Math.cos(t), sn = Math.sin(t), L = (i % 2 === 0), a = (L ? TOE : -TOE) - t * RAD;
+          o.s = s; o.X = L ? p[0] - c * OFF : p[0] + c * OFF; o.Z = L ? p[1] + sn * OFF : p[1] - sn * OFF; o.el.style.transform = L ? tr(p[0] - c * OFF, -30, -(p[1] + sn * OFF), 'rotateY(' + a.toFixed(3) + 'deg)') : tr(p[0] + c * OFF, -30, -(p[1] - sn * OFF), 'rotateY(' + a.toFixed(3) + 'deg)');
         }
-        phs.forEach(function (o) { putPh(o); });
+        phs.forEach(putPh);
         var curCap = -1;
+        function setOp(o, v) { if (Math.abs(v - o.op) > .004 || (v === 0) !== (o.op === 0)) { o.op = v; o.el.style.opacity = v.toFixed(3); } }
+        var gz = 0, dtS = .016;
+        function foc(d) { return d >= 650 ? cl((1550 - d) / 900) : cl((d + 500) / 1150); }
         function render() {
-          segs.forEach(function (g) { if (g.j * DS + DS < sc - BACK) { g.j += NSEG; putSeg(g); } var h = g.j * DS + DS < sc + 300; if (h !== g.h) { g.h = h; g.l.style.visibility = g.r.style.visibility = h ? 'hidden' : 'visible'; } });
-          var best = -1, bd = 1e9;
+          var pc = pos(sc), tc0 = th(sc + 420), s0 = Math.sin(tc0), c0 = Math.cos(tc0), hw = (vw.clientWidth || 600) / 2, best = -1, bd = 1e9, num = 0, den = 0;
+          phs.forEach(function (o) {
+            if (o.s < sc - 300) { o.m++; putPh(o); }
+            var d = o.s - sc, rx = o.X - pc[0], rz = o.Z - pc[1], f = rx * s0 + rz * c0, l = rx * c0 - rz * s0; o.fc = foc(d);
+            if (f > 150 && d > -400 && d < 1700) { var ang = Math.max(-.85, Math.min(.85, Math.atan2(l, f))); var wg = o.fc * o.fc * o.fc; num += wg * ang; den += wg; }
+          });
+          var gT = den > .0001 ? num / den * Math.min(1, den * 3) : 0; gz += (gT - gz) * (1 - Math.exp(-dtS * 3.2));
+          var tc = tc0 + gz, sT = Math.sin(tc), cT = Math.cos(tc);
+          dashes.forEach(function (g) {
+            if (g.j * DS + DS < sc - BACK) { g.j += ND; putDash(g); }
+            var d = g.s - sc; setOp(g, Math.min(cl((AHEAD - 300 - d) / 800), cl((d - 160) / 260)) * .9);
+          });
           phs.forEach(function (o, n) {
-            if (sOf(o) < sc - 300) { o.m++; putPh(o); }
-            var d = sOf(o) - sc, op = Math.max(0, Math.min(1, (AHEAD - 250 - d) / 500)); op = Math.round(op * 50) / 50;
-            if (op !== o.op) { o.op = op; o.el.style.opacity = op; }
-            if (d > -250 && d < 1100 && Math.abs(d - 350) < bd) { bd = Math.abs(d - 350); best = n; }
+            var rx = o.X - pc[0], rz = o.Z - pc[1], f = rx * sT + rz * cT, l = rx * cT - rz * sT, d = o.s - sc, v = 0;
+            if (f > 60) { var xs = Math.abs(l) * DP / f, hs = o.pw / 2 * DP / f * .95; v = Math.min(cl((AHEAD - 250 - d) / 600), cl((hw - xs - hs) / (hw * .06)), cl((f - 110) / 200)) * (.2 + .8 * o.fc); }
+            setOp(o, v);
+            if (d > -250 && d < 1100 && Math.abs(d - 650) < bd) { bd = Math.abs(d - 650); best = n; }
           });
           if (best > -1 && best !== curCap) { curCap = best; capT.textContent = phs[best].t; capD.textContent = phs[best].dt; cap.classList.remove('sw'); void cap.offsetWidth; cap.classList.add('sw'); }
-          var pc = pos(sc), yaw = th(sc + 140) * 180 / Math.PI, roll = kp(sc) * 1200, bob = Math.sin(sc * .02) * 2.5;
-          wd.style.transform = 'rotateZ(' + roll.toFixed(2) + 'deg) rotateY(' + yaw.toFixed(2) + 'deg) translate3d(' + (-pc[0]).toFixed(1) + 'px,' + bob.toFixed(1) + 'px,' + pc[1].toFixed(1) + 'px)';
+          wd.style.transform = 'translateZ(' + DP + 'px) rotateZ(' + (kp(sc) * 900).toFixed(3) + 'deg) rotateY(' + (tc * RAD).toFixed(3) + 'deg) translate3d(' + (-pc[0]).toFixed(2) + 'px,' + (Math.sin(sc * .02) * 2).toFixed(2) + 'px,' + pc[1].toFixed(2) + 'px)';
         }
-        function fit() { var w = vw.clientWidth; if (w) vw.style.perspective = Math.round(w * .95) + 'px'; }
+        function slow() { var w = 0; phs.forEach(function (o) { var d = o.s - sc; if (d > 300 && d < 1000) w = Math.max(w, Math.sin(Math.PI * (d - 300) / 700)); }); return 1 - .55 * w; }
+        function fit() { var w = vw.clientWidth; if (w) { DP = Math.round(w * .95); vw.style.perspective = DP + 'px'; } }
         fit(); if ('ResizeObserver' in window) new ResizeObserver(fit).observe(vw); else window.addEventListener('resize', fit);
-        mo.classList.add('dr-on'); st.setAttribute('role', 'img'); st.setAttribute('aria-label', 'Photos from DesignUp26 and Config, passing by on a winding ramp in a loop.');
+        mo.classList.add('dr-on'); st.setAttribute('role', 'img'); st.setAttribute('aria-label', 'Photos from DesignUp26 and Config, drifting toward you along a winding path in a loop.');
         var speed = 1, tgt = 1, last = 0, on = false, raf = 0;
         function frame(ts) {
           raf = 0; if (!on) return;
-          var dt = Math.min(.05, (ts - last) / 1000 || 0); last = ts; speed += (tgt - speed) * Math.min(1, dt * 4); if (tgt === 0 && speed < .002) speed = 0;
-          sc += V * speed * dt; render();
+          var dt = Math.min(.05, (ts - last) / 1000 || .016); last = ts; dtS += (dt - dtS) * .15;
+          speed += (tgt - speed) * Math.min(1, dtS * 3); if (tgt === 0 && speed < .002) speed = 0;
+          sc += V * speed * slow() * dtS; render();
           if (speed > 0 || tgt > 0) raf = requestAnimationFrame(frame);
         }
         function kick() { if (on && !raf) { last = performance.now(); raf = requestAnimationFrame(frame); } }
-        pp.addEventListener('click', function () { var p = mo.classList.toggle('is-paused'); tgt = p ? 0 : 1; pp.setAttribute('aria-pressed', p ? 'true' : 'false'); pp.setAttribute('aria-label', p ? 'Resume the drive' : 'Pause the drive'); kick(); });
+        pp.addEventListener('click', function () { var p = mo.classList.toggle('is-paused'); tgt = p ? 0 : 1; pp.setAttribute('aria-pressed', p ? 'true' : 'false'); pp.setAttribute('aria-label', p ? 'Resume' : 'Pause'); kick(); });
         if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { on = es[0].isIntersecting; if (on) kick(); }, { threshold: .15 }).observe(mo); else { on = true; kick(); }
         render();
       }
