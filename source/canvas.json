@@ -22,7 +22,7 @@
     },
     "DesignSystemUsage.dc.html": {
       "expand": "fill",
-      "h": 6610,
+      "h": 6576,
       "is_interactive": true,
       "title": "Proposals — Market, type and platform",
       "w": 1440,
@@ -67,7 +67,7 @@
     },
     "GravityDeck.dc.html": {
       "expand": "fill",
-      "h": 8190,
+      "h": 8480,
       "is_interactive": true,
       "title": "AI — Gravity",
       "w": 1440,
@@ -76,7 +76,7 @@
     },
     "LocalizationAutomation.dc.html": {
       "expand": "fill",
-      "h": 9660,
+      "h": 9656,
       "is_interactive": true,
       "title": "Proposal — Localization Automation",
       "w": 1440,

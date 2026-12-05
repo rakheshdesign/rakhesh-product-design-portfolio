@@ -109,3 +109,10 @@ Same pass as Localization: short lines, no repeats, merged sections, no empty gr
 - Section 1 is now "The retailer's journey": all four phone screens (Search, Results, Product page, Cart) visible at once in a staircase, step number and caption above each; tabs and radio CSS removed. 4 columns, 2 under 1100 px, 1 under 640 px.
 - Section 2 is "The swap, in the cart": three cards (Add Dolo 650 / Spot the badge / Replace in one tap) with arrows, first amber, last green. Replaces the interactive stepper. All facts kept; "Illustrative values" label kept.
 - Chevron arrows use clip-path, not 3 px borders (lint thick_border ratchet). Canvas height 9643.
+
+## 5 Dec 2026: scannable pass on Localization outcome, DSU takeaways, Gravity flow and reel (canvas v268, local, not pushed)
+- Localization "04 · Outcome" blocks 1/2/3: Where it stands is a status track (Applied solid green, Changed, Next muted); Hard parts are problem → answer rows with a one-line note; Made real with is a row of team pills. CSS `ws-*`, `hp-*`, `mw-*`.
+- Design System Usage Takeaways: three one-line rows (number, icon, lesson, mode chip) plus Proposed / Applied status pills (`tk3-*`); lead and two subs trimmed.
+- Gravity "How it works": five step cards with chips and arrows (`hw-*`), replaces the radio picker. Chevron arrows use clip-path (thick_border ratchet).
+- Gravity reel: Instagram embed iframe (`/reel/DfZbvfBy6ug/embed/`) in the page; retitled, chips, secondary "Open on Instagram" button. Embed loads in a real browser but was not previewed in the page (sandbox has no network). Fallback if it ever fails: host the MP4 (needs the file from Rakhesh).
+- Portfolio-wide long-text audit (`/tmp` script, paragraphs over 150 chars): what remains is mainly X-Y-Z impact statements (required format) and mock UI text.
